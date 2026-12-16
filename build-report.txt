@@ -1,3 +1,3 @@
 ﻿[IOSBuild] Release Succeeded → D:\ProjectUnity\wigame\Khonggioihan\build_ios
-  name=Mogok Gem Rush bundle=com.tami.mogok.gem.rusk.wii version=1.0.0 build=1
-  time=40s errors=0 warnings=5
+  name=Mogok Gem Rush bundle=com.tami.mogok.gem.rusk.wii version=1.0.0 build=2
+  time=42s errors=0 warnings=5
