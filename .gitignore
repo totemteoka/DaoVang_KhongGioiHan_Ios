@@ -1,0 +1,5 @@
+# Xcode / macOS sinh lại được
+.DS_Store
+xcuserdata/
+DerivedData/
+Il2CppTempDirArtifacts/
