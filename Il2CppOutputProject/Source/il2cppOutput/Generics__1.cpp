@@ -190,6 +190,7 @@ struct GenericInterfaceActionInvoker5
 };
 
 struct Action_1_t3DC3411926243F1DB9C330F8E105B904E38C1A0B;
+struct Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD;
 struct Action_1_t5E1C2DAAA7DA8E6C9B74EFD94A84F43295B12DDE;
 struct Action_1_tC08CABD73B553BC0216715761353DA85A6D117C4;
 struct Action_1_t55D52637AD3565EBA0677D7599F6DA10C665653F;
@@ -2508,6 +2509,24 @@ struct CellStreamingScratchBufferLayout_t9C3A198B967DCECDB79C97C05BEFAEA74E70077
 	int32_t ____L2ProbeSize;
 	int32_t ____ProbeCountInChunkLine;
 	int32_t ____ProbeCountInChunkSlice;
+};
+struct SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F 
+{
+	double ___next;
+	bool ___alive;
+	float ___speed;
+};
+struct SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F_marshaled_pinvoke
+{
+	double ___next;
+	int32_t ___alive;
+	float ___speed;
+};
+struct SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F_marshaled_com
+{
+	double ___next;
+	int32_t ___alive;
+	float ___speed;
 };
 struct U3Cm_CullingPlanesU3Ee__FixedBuffer_tC12F25D54F08F8DA4BD1129A6E4B09385A888B62 
 {
@@ -6731,6 +6750,9 @@ struct EntryProcessingInfo_tE4803801829E2739380552B9DE313B056A9C9289_marshaled_c
 	int32_t ___type;
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___rootEntry;
 };
+struct Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD  : public MulticastDelegate_t
+{
+};
 struct Action_1_tC08CABD73B553BC0216715761353DA85A6D117C4  : public MulticastDelegate_t
 {
 };
@@ -10733,6 +10755,68 @@ inline int32_t AnimationDataSet_2_get_capacity_mDC4A48F1B25AA6038875F6B782B2DC98
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationDataSet_2_set_capacity_mBE0F31C7E242AE52E80F1701FD6A7A73AB9CFE3B (AnimationDataSet_2_t0C85CDF29C591FFB68A31A73E030182698C727FA* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationDataSet_2_Remove_m8E194F544CC50F63FB757417EC28635B3C8CFE56 (AnimationDataSet_2_t0C85CDF29C591FFB68A31A73E030182698C727FA* __this, int32_t ___0_cancelledIndex, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m50624E8045BDA3828D6AFEF79AFCBB3C05F551D2_Multicast(Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD* __this, SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD* currentDelegate = reinterpret_cast<Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m50624E8045BDA3828D6AFEF79AFCBB3C05F551D2_OpenStatic(Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD* __this, SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m1021FAD333235971FCE4F2348698BAC9A01E5E63 (Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)Action_1_Invoke_m50624E8045BDA3828D6AFEF79AFCBB3C05F551D2_OpenStatic;
+		}
+		else
+		{
+			__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		if (il2cpp_codegen_class_is_value_type(il2cpp_codegen_object_get_class(__this->___m_target)))
+			__this->___method_code = (intptr_t)il2cpp_codegen_get_raw_data<void*>(__this->___m_target);
+		else
+			__this->___method_code = (intptr_t)__this->___m_target;
+		__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+	}
+	__this->___extra_arg = (intptr_t)Action_1_Invoke_m50624E8045BDA3828D6AFEF79AFCBB3C05F551D2_Multicast;
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m50624E8045BDA3828D6AFEF79AFCBB3C05F551D2 (Action_1_tDE67075F04F75CA4BFFF7E6A4DC7AEFF5C4191FD* __this, SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, SimBall_t2093484ECED2CD4D2AA2FAC14C3DFD8CC6C3233F, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"

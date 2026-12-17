@@ -6883,7 +6883,7 @@ IL_0154:
 IL_015a:
 	{
 		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_32 = (QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784*)il2cpp_codegen_object_new(QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784_il2cpp_TypeInfo_var);
-		QuadBatch__ctor_mEF9E7BC80C12BC8711A1C79173EDCB19E0F13BB4(L_32, G_B6_2, G_B6_1, G_B6_0, 8, 0, NULL);
+		QuadBatch__ctor_mEF9E7BC80C12BC8711A1C79173EDCB19E0F13BB4(L_32, G_B6_2, G_B6_1, G_B6_0, ((int32_t)40), 0, NULL);
 		NullCheck(G_B6_3);
 		G_B6_3->___bgB = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B6_3->___bgB), (void*)L_32);
@@ -6897,7 +6897,7 @@ IL_015a:
 			G_B8_0 = _stringLiteral4A261EB7E7319776625F5A015EA18053797E6890;
 			G_B8_1 = L_33;
 			G_B8_2 = __this;
-			goto IL_017e;
+			goto IL_017f;
 		}
 		G_B7_0 = _stringLiteral4A261EB7E7319776625F5A015EA18053797E6890;
 		G_B7_1 = L_33;
@@ -6908,10 +6908,10 @@ IL_015a:
 		G_B9_1 = G_B7_0;
 		G_B9_2 = G_B7_1;
 		G_B9_3 = G_B7_2;
-		goto IL_0184;
+		goto IL_0185;
 	}
 
-IL_017e:
+IL_017f:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_36 = ___0_m;
 		NullCheck(L_36);
@@ -6922,7 +6922,7 @@ IL_017e:
 		G_B9_3 = G_B8_2;
 	}
 
-IL_0184:
+IL_0185:
 	{
 		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_38 = (QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784*)il2cpp_codegen_object_new(QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784_il2cpp_TypeInfo_var);
 		QuadBatch__ctor_mEF9E7BC80C12BC8711A1C79173EDCB19E0F13BB4(L_38, G_B9_2, G_B9_1, G_B9_0, ((int32_t)40), 1, NULL);
@@ -6939,7 +6939,7 @@ IL_0184:
 			G_B11_0 = _stringLiteral7649AEE062EE200D5810926162F39A75BCEE5287;
 			G_B11_1 = L_39;
 			G_B11_2 = __this;
-			goto IL_01a9;
+			goto IL_01aa;
 		}
 		G_B10_0 = _stringLiteral7649AEE062EE200D5810926162F39A75BCEE5287;
 		G_B10_1 = L_39;
@@ -6950,10 +6950,10 @@ IL_0184:
 		G_B12_1 = G_B10_0;
 		G_B12_2 = G_B10_1;
 		G_B12_3 = G_B10_2;
-		goto IL_01af;
+		goto IL_01b0;
 	}
 
-IL_01a9:
+IL_01aa:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_42 = ___0_m;
 		NullCheck(L_42);
@@ -6964,7 +6964,7 @@ IL_01a9:
 		G_B12_3 = G_B11_2;
 	}
 
-IL_01af:
+IL_01b0:
 	{
 		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_44 = (QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784*)il2cpp_codegen_object_new(QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784_il2cpp_TypeInfo_var);
 		QuadBatch__ctor_mEF9E7BC80C12BC8711A1C79173EDCB19E0F13BB4(L_44, G_B12_2, G_B12_1, G_B12_0, ((int32_t)391), 2, NULL);
@@ -6981,7 +6981,7 @@ IL_01af:
 			G_B14_0 = _stringLiteralCB025E9BD3468BDCBEAA164BB6BC576FCBF1DF01;
 			G_B14_1 = L_45;
 			G_B14_2 = __this;
-			goto IL_01d7;
+			goto IL_01d8;
 		}
 		G_B13_0 = _stringLiteralCB025E9BD3468BDCBEAA164BB6BC576FCBF1DF01;
 		G_B13_1 = L_45;
@@ -6992,10 +6992,10 @@ IL_01af:
 		G_B15_1 = G_B13_0;
 		G_B15_2 = G_B13_1;
 		G_B15_3 = G_B13_2;
-		goto IL_01dd;
+		goto IL_01de;
 	}
 
-IL_01d7:
+IL_01d8:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_48 = ___0_m;
 		NullCheck(L_48);
@@ -7006,7 +7006,7 @@ IL_01d7:
 		G_B15_3 = G_B14_2;
 	}
 
-IL_01dd:
+IL_01de:
 	{
 		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_50 = (QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784*)il2cpp_codegen_object_new(QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784_il2cpp_TypeInfo_var);
 		QuadBatch__ctor_mEF9E7BC80C12BC8711A1C79173EDCB19E0F13BB4(L_50, G_B15_2, G_B15_1, G_B15_0, 2, 3, NULL);
@@ -7023,7 +7023,7 @@ IL_01dd:
 			G_B17_0 = _stringLiteral246FD2354269B93783757CA6CA680F79F322E378;
 			G_B17_1 = L_51;
 			G_B17_2 = __this;
-			goto IL_0201;
+			goto IL_0202;
 		}
 		G_B16_0 = _stringLiteral246FD2354269B93783757CA6CA680F79F322E378;
 		G_B16_1 = L_51;
@@ -7034,10 +7034,10 @@ IL_01dd:
 		G_B18_1 = G_B16_0;
 		G_B18_2 = G_B16_1;
 		G_B18_3 = G_B16_2;
-		goto IL_0207;
+		goto IL_0208;
 	}
 
-IL_0201:
+IL_0202:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_54 = ___0_m;
 		NullCheck(L_54);
@@ -7048,7 +7048,7 @@ IL_0201:
 		G_B18_3 = G_B17_2;
 	}
 
-IL_0207:
+IL_0208:
 	{
 		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_56 = (QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784*)il2cpp_codegen_object_new(QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784_il2cpp_TypeInfo_var);
 		QuadBatch__ctor_mEF9E7BC80C12BC8711A1C79173EDCB19E0F13BB4(L_56, G_B18_2, G_B18_1, G_B18_0, ((int32_t)820), 4, NULL);
@@ -7064,7 +7064,7 @@ IL_0207:
 		{
 			G_B20_0 = L_57;
 			G_B20_1 = __this;
-			goto IL_022a;
+			goto IL_022b;
 		}
 		G_B19_0 = L_57;
 		G_B19_1 = __this;
@@ -7073,10 +7073,10 @@ IL_0207:
 		G_B21_0 = ((Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)(NULL));
 		G_B21_1 = G_B19_0;
 		G_B21_2 = G_B19_1;
-		goto IL_0230;
+		goto IL_0231;
 	}
 
-IL_022a:
+IL_022b:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_60 = ___0_m;
 		NullCheck(L_60);
@@ -7086,7 +7086,7 @@ IL_022a:
 		G_B21_2 = G_B20_1;
 	}
 
-IL_0230:
+IL_0231:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_62 = ___0_m;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7097,7 +7097,7 @@ IL_0230:
 			G_B23_0 = G_B21_0;
 			G_B23_1 = G_B21_1;
 			G_B23_2 = G_B21_2;
-			goto IL_023c;
+			goto IL_023d;
 		}
 		G_B22_0 = G_B21_0;
 		G_B22_1 = G_B21_1;
@@ -7108,10 +7108,10 @@ IL_0230:
 		G_B24_1 = G_B22_0;
 		G_B24_2 = G_B22_1;
 		G_B24_3 = G_B22_2;
-		goto IL_0242;
+		goto IL_0243;
 	}
 
-IL_023c:
+IL_023d:
 	{
 		FieldMaterials_t9E638EC84BC744F9A9468BD7DAD5DD6C0155DB92* L_64 = ___0_m;
 		NullCheck(L_64);
@@ -7122,7 +7122,7 @@ IL_023c:
 		G_B24_3 = G_B23_2;
 	}
 
-IL_0242:
+IL_0243:
 	{
 		TextBatch_t510E1F9B82C03ACFEA7B8953610FB135FB95140B* L_66 = (TextBatch_t510E1F9B82C03ACFEA7B8953610FB135FB95140B*)il2cpp_codegen_object_new(TextBatch_t510E1F9B82C03ACFEA7B8953610FB135FB95140B_il2cpp_TypeInfo_var);
 		TextBatch__ctor_mF7930F683996782800CB1359991EEF3E0C065679(L_66, G_B24_2, G_B24_1, G_B24_0, ((int32_t)14), 5, NULL);
@@ -9278,8 +9278,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MineView_DrawCave_m9CDABA36CE863C88AE330
 	float V_10 = 0.0f;
 	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B V_11;
 	memset((&V_11), 0, sizeof(V_11));
+	int32_t V_12 = 0;
+	uint8_t V_13 = 0x0;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B V_14;
+	memset((&V_14), 0, sizeof(V_14));
+	float V_15 = 0.0f;
+	float V_16 = 0.0f;
+	int32_t V_17 = 0;
+	float V_18 = 0.0f;
 	float G_B3_0 = 0.0f;
 	float G_B6_0 = 0.0f;
+	int32_t G_B10_0 = 0;
+	int32_t G_B12_0 = 0;
+	int32_t G_B11_0 = 0;
+	float G_B13_0 = 0.0f;
+	int32_t G_B13_1 = 0;
+	float G_B16_0 = 0.0f;
+	float G_B20_0 = 0.0f;
 	{
 		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_0 = __this->___bgB;
 		NullCheck(L_0);
@@ -9367,110 +9382,380 @@ IL_005c:
 		float L_28 = V_2;
 		V_10 = ((float)il2cpp_codegen_subtract((1.0f), ((float)((560.0f)/L_28))));
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&V_11), (uint8_t)((int32_t)255), (uint8_t)((int32_t)255), (uint8_t)((int32_t)255), (uint8_t)((int32_t)255), NULL);
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_29 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
-		float L_30;
-		L_30 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_29, NULL);
-		float L_31 = V_5;
-		if ((!(((float)L_30) < ((float)L_31))))
+		V_12 = 1;
+		goto IL_028a;
+	}
+
+IL_00f4:
+	{
+		int32_t L_29 = V_12;
+		if ((((int32_t)L_29) == ((int32_t)1)))
 		{
-			goto IL_0165;
+			goto IL_00fd;
 		}
 	}
 	{
-		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_32 = __this->___bgB;
-		float L_33 = V_3;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_34 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
-		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		float L_35;
-		L_35 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_34, NULL);
-		float L_36 = V_4;
-		float L_37 = V_3;
-		float L_38 = V_5;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_39 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
-		float L_40;
-		L_40 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_39, NULL);
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_41;
-		memset((&L_41), 0, sizeof(L_41));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_41), L_33, ((float)il2cpp_codegen_subtract(L_35, (0.5f))), ((float)il2cpp_codegen_subtract(L_36, L_37)), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_38, L_40)), (0.519999981f))), NULL);
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_42;
-		memset((&L_42), 0, sizeof(L_42));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_42), (0.0f), (0.00200000009f), (1.0f), (0.0299999993f), NULL);
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_43;
-		memset((&L_43), 0, sizeof(L_43));
-		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&L_43), (uint8_t)((int32_t)105), (uint8_t)((int32_t)92), (uint8_t)((int32_t)82), (uint8_t)((int32_t)255), NULL);
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_44 = V_11;
-		NullCheck(L_32);
-		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_32, L_41, L_42, L_43, L_44, (0.0f), NULL);
+		G_B10_0 = ((int32_t)60);
+		goto IL_00ff;
 	}
 
-IL_0165:
+IL_00fd:
 	{
-		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_45 = __this->___bgB;
-		float L_46 = V_3;
-		float L_47 = V_5;
-		float L_48 = V_4;
-		float L_49 = V_3;
-		float L_50 = V_7;
-		float L_51 = V_5;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_52;
-		memset((&L_52), 0, sizeof(L_52));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_52), L_46, L_47, ((float)il2cpp_codegen_subtract(L_48, L_49)), ((float)il2cpp_codegen_subtract(L_50, L_51)), NULL);
-		float L_53 = V_9;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_54;
-		memset((&L_54), 0, sizeof(L_54));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_54), (0.0f), (0.0f), (1.0f), L_53, NULL);
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_55 = V_11;
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_56 = V_11;
-		NullCheck(L_45);
-		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_45, L_52, L_54, L_55, L_56, (0.0f), NULL);
-		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_57 = __this->___bgB;
-		float L_58 = V_3;
-		float L_59 = V_7;
-		float L_60 = V_4;
-		float L_61 = V_3;
-		float L_62 = V_8;
-		float L_63 = V_7;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_64;
-		memset((&L_64), 0, sizeof(L_64));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_64), L_58, L_59, ((float)il2cpp_codegen_subtract(L_60, L_61)), ((float)il2cpp_codegen_subtract(L_62, L_63)), NULL);
-		float L_65 = V_9;
-		float L_66 = V_10;
-		float L_67 = V_9;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_68;
-		memset((&L_68), 0, sizeof(L_68));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_68), (0.0f), L_65, (1.0f), ((float)il2cpp_codegen_subtract(L_66, L_67)), NULL);
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_69 = V_11;
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_70 = V_11;
-		NullCheck(L_57);
-		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_57, L_64, L_68, L_69, L_70, (0.0f), NULL);
-		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_71 = __this->___bgB;
-		float L_72 = V_3;
-		float L_73 = V_8;
-		float L_74 = V_4;
-		float L_75 = V_3;
-		float L_76 = V_6;
-		float L_77 = V_8;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_78;
-		memset((&L_78), 0, sizeof(L_78));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_78), L_72, L_73, ((float)il2cpp_codegen_subtract(L_74, L_75)), ((float)il2cpp_codegen_subtract(L_76, L_77)), NULL);
-		float L_79 = V_10;
-		float L_80 = V_10;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_81;
-		memset((&L_81), 0, sizeof(L_81));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_81), (0.0f), L_79, (1.0f), ((float)il2cpp_codegen_subtract((1.0f), L_80)), NULL);
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_82 = V_11;
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_83 = V_11;
-		NullCheck(L_71);
-		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_71, L_78, L_81, L_82, L_83, (0.0f), NULL);
-		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_84 = __this->___bgB;
-		NullCheck(L_84);
-		QuadBatch_End_m6CC111A3D9D8C4E5399A653FABCE733DB70713F1(L_84, NULL);
-		float L_85 = V_6;
-		__this->___caveTop = L_85;
-		float L_86 = V_0;
-		__this->___caveK = L_86;
-		float L_87 = V_3;
-		__this->___caveLeft = L_87;
+		G_B10_0 = ((int32_t)92);
+	}
+
+IL_00ff:
+	{
+		uint8_t L_30 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(G_B10_0,NULL));
+		V_13 = L_30;
+		uint8_t L_31 = V_13;
+		uint8_t L_32 = V_13;
+		uint8_t L_33 = V_13;
+		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&V_14), L_31, L_32, L_33, (uint8_t)((int32_t)255), NULL);
+		int32_t L_34 = V_12;
+		int32_t L_35 = ((((int32_t)((int32_t)(L_34&1))) == ((int32_t)1))? 1 : 0);
+		if (L_35)
+		{
+			G_B12_0 = L_35;
+			goto IL_0125;
+		}
+		G_B11_0 = L_35;
+	}
+	{
+		G_B13_0 = (0.0f);
+		G_B13_1 = G_B11_0;
+		goto IL_012a;
+	}
+
+IL_0125:
+	{
+		G_B13_0 = (1.0f);
+		G_B13_1 = G_B12_0;
+	}
+
+IL_012a:
+	{
+		V_15 = G_B13_0;
+		if (G_B13_1)
+		{
+			goto IL_0135;
+		}
+	}
+	{
+		G_B16_0 = (1.0f);
+		goto IL_013a;
+	}
+
+IL_0135:
+	{
+		G_B16_0 = (-1.0f);
+	}
+
+IL_013a:
+	{
+		V_16 = G_B16_0;
+		V_17 = 0;
+		goto IL_027c;
+	}
+
+IL_0144:
+	{
+		int32_t L_36 = V_17;
+		if (!L_36)
+		{
+			goto IL_0153;
+		}
+	}
+	{
+		float L_37 = V_3;
+		int32_t L_38 = V_12;
+		float L_39 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_38,NULL));
+		float L_40 = V_1;
+		float L_41 = V_0;
+		G_B20_0 = ((float)il2cpp_codegen_subtract(L_37, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_39, L_40)), L_41))));
+		goto IL_015f;
+	}
+
+IL_0153:
+	{
+		float L_42 = V_4;
+		int32_t L_43 = V_12;
+		float L_44 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_subtract(L_43, 1)),NULL));
+		float L_45 = V_1;
+		float L_46 = V_0;
+		G_B20_0 = ((float)il2cpp_codegen_add(L_42, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_44, L_45)), L_46))));
+	}
+
+IL_015f:
+	{
+		V_18 = G_B20_0;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_47 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_48;
+		L_48 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_47, NULL);
+		float L_49 = V_5;
+		if ((!(((float)L_48) < ((float)L_49))))
+		{
+			goto IL_01d4;
+		}
+	}
+	{
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_50 = __this->___bgB;
+		float L_51 = V_18;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_52 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_53;
+		L_53 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_52, NULL);
+		float L_54 = V_1;
+		float L_55 = V_0;
+		float L_56 = V_5;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_57 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		float L_58;
+		L_58 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_57, NULL);
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_59;
+		memset((&L_59), 0, sizeof(L_59));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_59), L_51, ((float)il2cpp_codegen_subtract(L_53, (0.5f))), ((float)il2cpp_codegen_multiply(L_54, L_55)), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_56, L_58)), (0.519999981f))), NULL);
+		float L_60 = V_15;
+		float L_61 = V_16;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_62;
+		memset((&L_62), 0, sizeof(L_62));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_62), L_60, (0.00200000009f), L_61, (0.0299999993f), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_63;
+		memset((&L_63), 0, sizeof(L_63));
+		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&L_63), (uint8_t)((int32_t)38), (uint8_t)((int32_t)33), (uint8_t)((int32_t)30), (uint8_t)((int32_t)255), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_64 = V_14;
+		NullCheck(L_50);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_50, L_59, L_62, L_63, L_64, (0.0f), NULL);
+	}
+
+IL_01d4:
+	{
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_65 = __this->___bgB;
+		float L_66 = V_18;
+		float L_67 = V_5;
+		float L_68 = V_1;
+		float L_69 = V_0;
+		float L_70 = V_7;
+		float L_71 = V_5;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_72;
+		memset((&L_72), 0, sizeof(L_72));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_72), L_66, L_67, ((float)il2cpp_codegen_multiply(L_68, L_69)), ((float)il2cpp_codegen_subtract(L_70, L_71)), NULL);
+		float L_73 = V_15;
+		float L_74 = V_16;
+		float L_75 = V_9;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_76;
+		memset((&L_76), 0, sizeof(L_76));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_76), L_73, (0.0f), L_74, L_75, NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_77 = V_14;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_78 = V_14;
+		NullCheck(L_65);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_65, L_72, L_76, L_77, L_78, (0.0f), NULL);
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_79 = __this->___bgB;
+		float L_80 = V_18;
+		float L_81 = V_7;
+		float L_82 = V_1;
+		float L_83 = V_0;
+		float L_84 = V_8;
+		float L_85 = V_7;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_86;
+		memset((&L_86), 0, sizeof(L_86));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_86), L_80, L_81, ((float)il2cpp_codegen_multiply(L_82, L_83)), ((float)il2cpp_codegen_subtract(L_84, L_85)), NULL);
+		float L_87 = V_15;
+		float L_88 = V_9;
+		float L_89 = V_16;
+		float L_90 = V_10;
+		float L_91 = V_9;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_92;
+		memset((&L_92), 0, sizeof(L_92));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_92), L_87, L_88, L_89, ((float)il2cpp_codegen_subtract(L_90, L_91)), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_93 = V_14;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_94 = V_14;
+		NullCheck(L_79);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_79, L_86, L_92, L_93, L_94, (0.0f), NULL);
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_95 = __this->___bgB;
+		float L_96 = V_18;
+		float L_97 = V_8;
+		float L_98 = V_1;
+		float L_99 = V_0;
+		float L_100 = V_6;
+		float L_101 = V_8;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_102;
+		memset((&L_102), 0, sizeof(L_102));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_102), L_96, L_97, ((float)il2cpp_codegen_multiply(L_98, L_99)), ((float)il2cpp_codegen_subtract(L_100, L_101)), NULL);
+		float L_103 = V_15;
+		float L_104 = V_10;
+		float L_105 = V_16;
+		float L_106 = V_10;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_107;
+		memset((&L_107), 0, sizeof(L_107));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_107), L_103, L_104, L_105, ((float)il2cpp_codegen_subtract((1.0f), L_106)), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_108 = V_14;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_109 = V_14;
+		NullCheck(L_95);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_95, L_102, L_107, L_108, L_109, (0.0f), NULL);
+		int32_t L_110 = V_17;
+		V_17 = ((int32_t)il2cpp_codegen_add(L_110, 1));
+	}
+
+IL_027c:
+	{
+		int32_t L_111 = V_17;
+		if ((((int32_t)L_111) < ((int32_t)2)))
+		{
+			goto IL_0144;
+		}
+	}
+	{
+		int32_t L_112 = V_12;
+		V_12 = ((int32_t)il2cpp_codegen_add(L_112, 1));
+	}
+
+IL_028a:
+	{
+		int32_t L_113 = V_12;
+		if ((((int32_t)L_113) > ((int32_t)4)))
+		{
+			goto IL_02c6;
+		}
+	}
+	{
+		float L_114 = V_4;
+		int32_t L_115 = V_12;
+		float L_116 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_subtract(L_115, 1)),NULL));
+		float L_117 = V_1;
+		float L_118 = V_0;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_119 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_120;
+		L_120 = Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline(L_119, NULL);
+		if ((((float)((float)il2cpp_codegen_add(L_114, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_116, L_117)), L_118))))) < ((float)L_120)))
+		{
+			goto IL_00f4;
+		}
+	}
+	{
+		float L_121 = V_3;
+		int32_t L_122 = V_12;
+		float L_123 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_subtract(L_122, 1)),NULL));
+		float L_124 = V_1;
+		float L_125 = V_0;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_126 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_127;
+		L_127 = Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline(L_126, NULL);
+		if ((((float)((float)il2cpp_codegen_subtract(L_121, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_123, L_124)), L_125))))) > ((float)L_127)))
+		{
+			goto IL_00f4;
+		}
+	}
+
+IL_02c6:
+	{
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_128 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_129;
+		L_129 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_128, NULL);
+		float L_130 = V_5;
+		if ((!(((float)L_129) < ((float)L_130))))
+		{
+			goto IL_033f;
+		}
+	}
+	{
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_131 = __this->___bgB;
+		float L_132 = V_3;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_133 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_134;
+		L_134 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_133, NULL);
+		float L_135 = V_4;
+		float L_136 = V_3;
+		float L_137 = V_5;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_138 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___viewRect);
+		float L_139;
+		L_139 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline(L_138, NULL);
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_140;
+		memset((&L_140), 0, sizeof(L_140));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_140), L_132, ((float)il2cpp_codegen_subtract(L_134, (0.5f))), ((float)il2cpp_codegen_subtract(L_135, L_136)), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_137, L_139)), (0.519999981f))), NULL);
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_141;
+		memset((&L_141), 0, sizeof(L_141));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_141), (0.0f), (0.00200000009f), (1.0f), (0.0299999993f), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_142;
+		memset((&L_142), 0, sizeof(L_142));
+		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&L_142), (uint8_t)((int32_t)105), (uint8_t)((int32_t)92), (uint8_t)((int32_t)82), (uint8_t)((int32_t)255), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_143 = V_11;
+		NullCheck(L_131);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_131, L_140, L_141, L_142, L_143, (0.0f), NULL);
+	}
+
+IL_033f:
+	{
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_144 = __this->___bgB;
+		float L_145 = V_3;
+		float L_146 = V_5;
+		float L_147 = V_4;
+		float L_148 = V_3;
+		float L_149 = V_7;
+		float L_150 = V_5;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_151;
+		memset((&L_151), 0, sizeof(L_151));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_151), L_145, L_146, ((float)il2cpp_codegen_subtract(L_147, L_148)), ((float)il2cpp_codegen_subtract(L_149, L_150)), NULL);
+		float L_152 = V_9;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_153;
+		memset((&L_153), 0, sizeof(L_153));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_153), (0.0f), (0.0f), (1.0f), L_152, NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_154 = V_11;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_155 = V_11;
+		NullCheck(L_144);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_144, L_151, L_153, L_154, L_155, (0.0f), NULL);
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_156 = __this->___bgB;
+		float L_157 = V_3;
+		float L_158 = V_7;
+		float L_159 = V_4;
+		float L_160 = V_3;
+		float L_161 = V_8;
+		float L_162 = V_7;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_163;
+		memset((&L_163), 0, sizeof(L_163));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_163), L_157, L_158, ((float)il2cpp_codegen_subtract(L_159, L_160)), ((float)il2cpp_codegen_subtract(L_161, L_162)), NULL);
+		float L_164 = V_9;
+		float L_165 = V_10;
+		float L_166 = V_9;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_167;
+		memset((&L_167), 0, sizeof(L_167));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_167), (0.0f), L_164, (1.0f), ((float)il2cpp_codegen_subtract(L_165, L_166)), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_168 = V_11;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_169 = V_11;
+		NullCheck(L_156);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_156, L_163, L_167, L_168, L_169, (0.0f), NULL);
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_170 = __this->___bgB;
+		float L_171 = V_3;
+		float L_172 = V_8;
+		float L_173 = V_4;
+		float L_174 = V_3;
+		float L_175 = V_6;
+		float L_176 = V_8;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_177;
+		memset((&L_177), 0, sizeof(L_177));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_177), L_171, L_172, ((float)il2cpp_codegen_subtract(L_173, L_174)), ((float)il2cpp_codegen_subtract(L_175, L_176)), NULL);
+		float L_178 = V_10;
+		float L_179 = V_10;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_180;
+		memset((&L_180), 0, sizeof(L_180));
+		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_180), (0.0f), L_178, (1.0f), ((float)il2cpp_codegen_subtract((1.0f), L_179)), NULL);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_181 = V_11;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_182 = V_11;
+		NullCheck(L_170);
+		QuadBatch_AddRect_m7947F6BA5D0C492BD3678D26D238E9C1D4FAFFC0(L_170, L_177, L_180, L_181, L_182, (0.0f), NULL);
+		QuadBatch_tC040B94C67CEB0BD386720F0A897B0D1BC1AB784* L_183 = __this->___bgB;
+		NullCheck(L_183);
+		QuadBatch_End_m6CC111A3D9D8C4E5399A653FABCE733DB70713F1(L_183, NULL);
+		float L_184 = V_6;
+		__this->___caveTop = L_184;
+		float L_185 = V_0;
+		__this->___caveK = L_185;
+		float L_186 = V_3;
+		__this->___caveLeft = L_186;
 		return;
 	}
 }
