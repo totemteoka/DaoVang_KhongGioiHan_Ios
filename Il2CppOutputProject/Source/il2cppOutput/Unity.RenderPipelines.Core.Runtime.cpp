@@ -11416,7 +11416,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRSystem_UnityEngine_Experimental_Render
 		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
 		NullCheck(L_3);
 		Assembly_t* L_4;
-		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(27, L_3);
+		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(29, L_3);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_5, NULL, (intptr_t)((void*)XRSystem_ResetStaticsOnLoad_mE03757A94785EC43EF8D8DF6F7D46E4BA621039C_RuntimeMethod_var), NULL);
 		LifecycleMethodRegistration_Register_mBB010D57CE5CE9C837B35F645C980574B54BA72D(L_1, L_4, _stringLiteral3A8E4D2AA2B675567B636B0A7E47384DF5F11C13, L_5, NULL);
@@ -25772,7 +25772,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializableEnum__ctor_m0EC8862E7D14F1C0
 		Type_t* L_0 = ___0_enumType;
 		NullCheck(L_0);
 		String_t* L_1;
-		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(25, L_0);
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(27, L_0);
 		__this->___m_EnumTypeAsString = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_EnumTypeAsString), (void*)L_1);
 		Type_t* L_2 = ___0_enumType;

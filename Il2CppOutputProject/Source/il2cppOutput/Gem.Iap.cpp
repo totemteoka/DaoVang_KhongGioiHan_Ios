@@ -1,0 +1,3786 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename T1>
+struct InterfaceActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+
+struct Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74;
+struct Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3;
+struct Action_1_tBE5538667781E618B8E77753B19A6A0967172899;
+struct Action_1_tBB5A52E9AEFBC4F0C8D94D39CAD16BCB6B8B5929;
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+struct Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4;
+struct Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172;
+struct Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1;
+struct Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2;
+struct Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56;
+struct Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA;
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A;
+struct Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505;
+struct Action_1_tBA6D788C0EF80FC6BBCE955A92E44471833242B0;
+struct Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D;
+struct Action_2_t2CC39FB93932E7F6F276E00CB81D3D6E3D3C1F4D;
+struct Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3;
+struct Dictionary_2_t403063CE4960B4F46C688912237C6A27E550FF55;
+struct Dictionary_2_t1CDD1E7F08101D48F492ACEE2FB221C189839C18;
+struct Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28;
+struct Dictionary_2_tBCBE30DB7E29F9FCE3BDD2196FCFA56FD946A331;
+struct Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83;
+struct Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C;
+struct Func_1_tD59A12717D79BFB403BF973694B1BE5B85474BD1;
+struct Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516;
+struct Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3;
+struct Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86;
+struct Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041;
+struct Func_2_t9411B5EEDC5B4099FE9226A3C6B92CA846F8991D;
+struct Func_2_tBE6BE5A4E4F7FED7B1EE3446A907877305B72A87;
+struct IEnumerable_1_t339DB68E686354A3A45651000C35D460D8E80213;
+struct IEnumerable_1_t48C3029BD5B19F0064FE36CFBA574C7E4D96418D;
+struct IEnumerable_1_t110DB23402F72C1F53856E7306AFBBB9BA721A5D;
+struct IEnumerable_1_tBA9656D9C0A414193E56C57D457C5D6C7CFD4FE1;
+struct IEnumerable_1_t08B0645CC1DA9DCB872904100C54313EFD405262;
+struct IEnumerable_1_t759767F8BB933254789478CBE848FEF74B1F98F2;
+struct IEnumerable_1_t2BD41C083C8A0ED1A3EEE3F369A8F72250106A54;
+struct IEnumerable_1_t6D5FFB1B4A97F30426C5D394135AD0D2FAEAE680;
+struct IEnumerator_1_tFD0D0803A181170868F6E613A0C34AD42F9225B1;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct IList_1_t74828B96E3BC7AEE92277ED7CC46889526A59FCD;
+struct IReadOnlyDictionary_2_tD38BB3D5CF1B604D95354E070EF7D17708342F48;
+struct IReadOnlyList_1_tC40A4A3362889FB8EE785DE08F3920C15FB27954;
+struct IReadOnlyList_1_tF5BC616571F2E44A5CC310E9DAC01632BC0872AC;
+struct IReadOnlyList_1_t2AD8F01506F1F7F224DE4E189911DB20E17C7496;
+struct IReadOnlyList_1_tE65BA220E07B4BF3ED517AD8DCB005015B3AC8F9;
+struct KeyCollection_t2EDD317F5771E575ACB63527B5AFB71291040342;
+struct List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312;
+struct List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB;
+struct List_1_tE1242F2AD136535980F77E201E8C0BBEE8262B34;
+struct List_1_tA265F918639F90CCD79CA8254869495172C9BF18;
+struct List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5;
+struct List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12;
+struct Predicate_1_t7F48518B008C1472339EEEBABA3DE203FE1F26ED;
+struct ValueCollection_t238D0D2427C6B841A01F522A41540165A2C4AE76;
+struct EntryU5BU5D_t1AF33AD0B7330843448956EC4277517081658AE7;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct IPurchasedProductInfoU5BU5D_tEE9AEC2F26D1A8CBEEF1E08D59AF463174B5495A;
+struct IapEntitlementU5BU5D_t5454FAE1D22C70C60E7E92B2027C449E77D19C6D;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct ProductU5BU5D_tE81B9EA5AF42D35CED9E5F1A31843D77B9447B49;
+struct ProductDefinitionU5BU5D_t61C99AE57692BC139F457ACBD77ABB29FD8EFBEA;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA;
+struct Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B;
+struct CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F;
+struct CatalogListing_tC4E89A5FBD6F52F0EC11E5C4C88B5082BBB87B90;
+struct CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57;
+struct ContextCallback_tE8AFBDBFCC040FDA8DA8C1EEFE9BD66B16BDA007;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
+struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
+struct DeferredOrder_tCADDDD9E5E73B0B3679BEC0800A80F29192D7F56;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct EmbeddedAttribute_t896A6016FD3D596572FB9A827E032AF7AD9308B2;
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
+struct Exception_t;
+struct FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8;
+struct GameSession_tC2F0D947B948BC4D87E08EEA8FCA487CC387830A;
+struct IAppleStoreExtendedProductService_tA84A90E433E78BDCB7B92164002EDC7E6B5996D7;
+struct IAppleStoreExtendedPurchaseService_t8CA730078567075363B5DCF653348A6B685441A7;
+struct IAsyncStateMachine_t0680C7F905C553076B552D5A1A6E39E2F0F36AA2;
+struct ICart_t54844F3BE8B3D7FDCD3505D0F05B4E1C5F4DFAB5;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131;
+struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
+struct IIapBackend_tDCDD5CE4FE802869CD82BC4844FBDC1D452BCC41;
+struct IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0;
+struct IProductService_t24C8D2743C69C199A7F8001747B350F16EABACD5;
+struct IPurchaseService_t90AFB4B315013396442830754FCF0258C6073A43;
+struct IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A;
+struct IRetryPolicy_t4461F1E6BC78A537FDFA771BA6C4E2BAED63889B;
+struct IStoreService_t3374B405CC62E2140B11BBA0BCDC036EF117C7FD;
+struct IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A;
+struct IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B;
+struct IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B;
+struct IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8;
+struct MethodInfo_t;
+struct NullableAttribute_t59F9E0CBCA9B0C45515C78D59E801C98F907F7E8;
+struct NullableContextAttribute_t9AE2895F195F1A8C02D009EFF334DB665905DCF0;
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472;
+struct Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F;
+struct Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1;
+struct PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1;
+struct Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76;
+struct ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD;
+struct ProductFetchFailed_t264E61FA1462AB7154ECB0A1D68494FE2DC92C8A;
+struct ProductMetadata_t2D6C6454A305A6790D8903169E3B136EB13417E1;
+struct PurchasesFetchFailureDescription_t63013CCCB919EEC32CC959B46190D43C08CA293C;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct StackGuard_tACE063A1B7374BDF4AD472DE4585D05AD8745352;
+struct StoreConnectionFailureDescription_t6A3E0D46B5D9DF5E2929B1FA36C4CB366E63CF8A;
+struct StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029;
+struct String_t;
+struct SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75;
+struct SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0;
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572;
+struct TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0;
+struct TaskScheduler_t3F0550EBEF7C41F74EC8C08FF4BED0D8CE66006E;
+struct TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4;
+struct UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct ContingentProperties_t3FA59480914505CEA917B1002EC675F29D0CB540;
+struct U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7;
+struct U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5;
+struct Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tBE5538667781E618B8E77753B19A6A0967172899_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IAppleStoreExtendedProductService_tA84A90E433E78BDCB7B92164002EDC7E6B5996D7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IAppleStoreExtendedPurchaseService_t8CA730078567075363B5DCF653348A6B685441A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ICart_t54844F3BE8B3D7FDCD3505D0F05B4E1C5F4DFAB5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerable_1_t08B0645CC1DA9DCB872904100C54313EFD405262_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_1_tFD0D0803A181170868F6E613A0C34AD42F9225B1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* PurchaseFailureReason_t0567DFEBCC078229A0C360E2CE3F0E6CFA8B819E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral16731979C04FB8F16F583E6FDAF62BF8BA5A4B1F;
+IL2CPP_EXTERN_C String_t* _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745;
+IL2CPP_EXTERN_C String_t* _stringLiteral53BBD1BBDC8A624DC05DF9651DBA6554CF4D0938;
+IL2CPP_EXTERN_C String_t* _stringLiteral5B52714C530B7F06A491E0453548C103378B3C0C;
+IL2CPP_EXTERN_C String_t* _stringLiteral7204404F2CB128EB95C8EE4F4D6C6BED9773520F;
+IL2CPP_EXTERN_C String_t* _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2;
+IL2CPP_EXTERN_C String_t* _stringLiteralBCC0911CE426D877B78A0A610B8CDB434671A83F;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_m0952C8E8F9422199EC58A5AE5B6209F3B83AC190_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Cast_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_mA6FDD15010E6309491A9FB24551F5980692EB85C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Concat_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_m9C0643DCDD7D84B361E1E7C12E897C55A2044FAD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_FirstOrDefault_TisCartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F_mD0A8B5253E14D9C2E6DB9DF4EF31E5F2CFDA8762_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Select_TisIapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_m81C5D3217C6DBA1E6F8CFDF58F986D4BA6CF3B37_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Select_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_TisIapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_m95D02AFF7C14D976B4D33857730130D54DA0B11F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_ToList_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_mB682B5BDD25822B4ED6A465FC73020798EC9C68E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Where_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_m4C8CEA26D72467A98CEF631FBB0D11328EB3E099_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* JsonUtility_FromJson_TisIntro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117_mF56A20ED7E859F8709FD1B699D5A5CE69C1629EA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mF26B9F02DE3FE4F3A2807E0DAA500ADA25AA3B59_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mB59AE7E3188F2E2D2471061ECFF798E02D90EA1E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CConnectU3Eb__5_0_m7A4D662D9A3BB32C294705F04A1A1F7A10E6F0C2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CConnectU3Eb__5_1_m7AAE770F5895BCF70AAE97AB40A24934DA152714_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CConnectU3Eb__5_2_m158DFE48EE1C1CD00EA8667FFC2B83FEA3B1CFE7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CConnectU3Eb__5_3_m231C7E0FC569A14E4CAC9575512C8535BC0B6C0D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CConnectU3Eb__5_4_m40EE1D10D88752967E10D524CEA7D699C2A5F77E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CConnectU3Eb__5_7_m1FF60626A490A64B2A0F689883EB576F46E8B2D2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3COnProductsU3Eb__6_0_m528DAC3345B37C3565A98A1DA9F928157D9BE7CF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CProductIdU3Eb__14_0_mD02A5B06ECCA1A0DD9648859F1D00ED523494065_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CSubU3Eb__15_0_m79BB7250199C6940D9AD2A9450E5601BC5DEE751_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass6_0_U3COnProductsU3Eb__1_mF7877E6F99F01292FA279557A58E2733BB794BAA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityIapBackend_OnPaid_m7421A3332CF19344D11485BA03AD5509BE2DE115_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityIapBackend_OnProducts_mC1BCA5A700D4DD53403D3D57995CECCD72E55A93_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityIapBackend_OnPurchases_mCF119B540C20C59AEDDE43797E1BEABCF1A20174_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityIapBackend_U3CConnectU3Eb__5_5_mA414F75D77C3A05525621CB620B7DA6B84530D51_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityIapBackend_U3CConnectU3Eb__5_6_mED197AD5217556727AFEBF68845034A59DE2C19C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityIapBackend_U3CRestoreU3Eb__12_0_mFE0DB4CC0045EC6C41E7DAD47002CA3C0253D8D9_RuntimeMethod_var;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_t32DE71A6F1ED4B962401973A4E451E4C4E82E539 
+{
+};
+struct Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t1AF33AD0B7330843448956EC4277517081658AE7* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t2EDD317F5771E575ACB63527B5AFB71291040342* ____keys;
+	ValueCollection_t238D0D2427C6B841A01F522A41540165A2C4AE76* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312  : public RuntimeObject
+{
+	IPurchasedProductInfoU5BU5D_tEE9AEC2F26D1A8CBEEF1E08D59AF463174B5495A* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB  : public RuntimeObject
+{
+	IapEntitlementU5BU5D_t5454FAE1D22C70C60E7E92B2027C449E77D19C6D* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5  : public RuntimeObject
+{
+	ProductU5BU5D_tE81B9EA5AF42D35CED9E5F1A31843D77B9447B49* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D  : public RuntimeObject
+{
+	ProductDefinitionU5BU5D_t61C99AE57692BC139F457ACBD77ABB29FD8EFBEA* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E  : public RuntimeObject
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA  : public RuntimeObject
+{
+};
+struct CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F  : public RuntimeObject
+{
+	Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* ___U3CProductU3Ek__BackingField;
+	String_t* ___U3CCatalogListingIdU3Ek__BackingField;
+	int32_t ___U3CQuantityU3Ek__BackingField;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0  : public RuntimeObject
+{
+	bool ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	bool ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	String_t* ___m_name;
+	String_t* ___englishname;
+	String_t* ___nativename;
+	String_t* ___iso3lang;
+	String_t* ___iso2lang;
+	String_t* ___win3lang;
+	String_t* ___territory;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___parent_culture;
+	bool ___constructed;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D* ___m_cultureData;
+	bool ___m_isInherited;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke
+{
+	int32_t ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	int32_t ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	char* ___m_name;
+	char* ___englishname;
+	char* ___nativename;
+	char* ___iso3lang;
+	char* ___iso2lang;
+	char* ___win3lang;
+	char* ___territory;
+	char** ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke* ___parent_culture;
+	int32_t ___constructed;
+	Il2CppSafeArray* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke* ___m_cultureData;
+	int32_t ___m_isInherited;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com
+{
+	int32_t ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	int32_t ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	Il2CppChar* ___m_name;
+	Il2CppChar* ___englishname;
+	Il2CppChar* ___nativename;
+	Il2CppChar* ___iso3lang;
+	Il2CppChar* ___iso2lang;
+	Il2CppChar* ___win3lang;
+	Il2CppChar* ___territory;
+	Il2CppChar** ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com* ___parent_culture;
+	int32_t ___constructed;
+	Il2CppSafeArray* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com* ___m_cultureData;
+	int32_t ___m_isInherited;
+};
+struct IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8  : public RuntimeObject
+{
+	String_t* ___id;
+	String_t* ___price;
+	bool ___trialEligible;
+};
+struct Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F  : public RuntimeObject
+{
+	RuntimeObject* ___U3CCartOrderedU3Ek__BackingField;
+	RuntimeObject* ___U3CInfoU3Ek__BackingField;
+};
+struct Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1  : public RuntimeObject
+{
+	RuntimeObject* ___U3CConfirmedOrdersU3Ek__BackingField;
+	RuntimeObject* ___U3CPendingOrdersU3Ek__BackingField;
+	RuntimeObject* ___U3CDeferredOrdersU3Ek__BackingField;
+};
+struct ProductFetchFailed_t264E61FA1462AB7154ECB0A1D68494FE2DC92C8A  : public RuntimeObject
+{
+	List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D* ___U3CFailedFetchProductsU3Ek__BackingField;
+	String_t* ___U3CFailureReasonU3Ek__BackingField;
+};
+struct StoreConnectionFailureDescription_t6A3E0D46B5D9DF5E2929B1FA36C4CB366E63CF8A  : public RuntimeObject
+{
+	String_t* ___message;
+	bool ___isRetryable;
+};
+struct StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029  : public RuntimeObject
+{
+	RuntimeObject* ___m_StoreService;
+	RuntimeObject* ___m_ProductService;
+	RuntimeObject* ___m_PurchaseService;
+};
+struct StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572  : public RuntimeObject
+{
+	int32_t ___m_taskId;
+	Delegate_t* ___m_action;
+	RuntimeObject* ___m_stateObject;
+	TaskScheduler_t3F0550EBEF7C41F74EC8C08FF4BED0D8CE66006E* ___m_taskScheduler;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_parent;
+	int32_t ___m_stateFlags;
+	RuntimeObject* ___m_continuationObject;
+	ContingentProperties_t3FA59480914505CEA917B1002EC675F29D0CB540* ___m_contingentProperties;
+};
+struct UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194  : public RuntimeObject
+{
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* ___store;
+	IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* ___config;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___restoreDone;
+	bool ___connecting;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7  : public RuntimeObject
+{
+};
+struct U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5  : public RuntimeObject
+{
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___intro;
+};
+struct Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117  : public RuntimeObject
+{
+	String_t* ___isEligibleForIntroOffer;
+	String_t* ___introductoryPrice;
+	String_t* ___numberOfUnits;
+};
+struct Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 
+{
+	bool ___hasValue;
+	bool ___value;
+};
+struct AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF 
+{
+	RuntimeObject* ___m_stateMachine;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___m_defaultContextAction;
+};
+struct AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_pinvoke
+{
+	RuntimeObject* ___m_stateMachine;
+	Il2CppMethodPointer ___m_defaultContextAction;
+};
+struct AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_com
+{
+	RuntimeObject* ___m_stateMachine;
+	Il2CppMethodPointer ___m_defaultContextAction;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	uint64_t ____dateData;
+};
+struct Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___flags;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___flags_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___hi_OffsetPadding[4];
+			int32_t ___hi;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___hi_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___hi_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___lo_OffsetPadding[8];
+			int32_t ___lo;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___lo_OffsetPadding_forAlignmentOnly[8];
+			int32_t ___lo_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___mid_OffsetPadding[12];
+			int32_t ___mid;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___mid_OffsetPadding_forAlignmentOnly[12];
+			int32_t ___mid_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___ulomidLE_OffsetPadding[8];
+			uint64_t ___ulomidLE;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___ulomidLE_OffsetPadding_forAlignmentOnly[8];
+			uint64_t ___ulomidLE_forAlignmentOnly;
+		};
+	};
+};
+struct DeferredOrder_tCADDDD9E5E73B0B3679BEC0800A80F29192D7F56  : public Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F
+{
+};
+struct EmbeddedAttribute_t896A6016FD3D596572FB9A827E032AF7AD9308B2  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct NullableAttribute_t59F9E0CBCA9B0C45515C78D59E801C98F907F7E8  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___NullableFlags;
+};
+struct NullableContextAttribute_t9AE2895F195F1A8C02D009EFF334DB665905DCF0  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
+{
+	uint8_t ___Flag;
+};
+struct PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1  : public Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F
+{
+};
+struct TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 
+{
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_marshaled_pinvoke
+{
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_marshaled_com
+{
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A 
+{
+	int64_t ____ticks;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D 
+{
+	SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* ___m_synchronizationContext;
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D_marshaled_pinvoke
+{
+	SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* ___m_synchronizationContext;
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_pinvoke ___m_coreState;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D_marshaled_com
+{
+	SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* ___m_synchronizationContext;
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_com ___m_coreState;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B  : public RuntimeObject
+{
+	String_t* ___productId;
+	String_t* ___transactionId;
+	bool ___trial;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___expiresUtc;
+};
+struct IapPeriod_tD40B8B1015FC40B3A522889CE1103880DFE145FF 
+{
+	int32_t ___value__;
+};
+struct IapState_t9A96C1C51D650BA6AFBFD1902780B81ECCDDBCFE 
+{
+	int32_t ___value__;
+};
+struct NumberStyles_t567C6CBC2A2B5B5A2C43B2855D158949984A810C 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct ProductMetadata_t2D6C6454A305A6790D8903169E3B136EB13417E1  : public RuntimeObject
+{
+	String_t* ___U3ClocalizedPriceStringU3Ek__BackingField;
+	String_t* ___U3ClocalizedTitleU3Ek__BackingField;
+	String_t* ___U3ClocalizedDescriptionU3Ek__BackingField;
+	String_t* ___U3CisoCurrencyCodeU3Ek__BackingField;
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___U3ClocalizedPriceU3Ek__BackingField;
+};
+struct ProductType_t3E3C0899CBE746FF7DBF4CC3071C10CDB9600DB3 
+{
+	int32_t ___value__;
+};
+struct PurchaseFailureReason_t0567DFEBCC078229A0C360E2CE3F0E6CFA8B819E 
+{
+	int32_t ___value__;
+};
+struct PurchasesFetchFailureReason_t904BA8FAEE681FA4663B560C590F0E4C2D199F9F 
+{
+	int32_t ___value__;
+};
+struct Result_tD15FA4F0DD4C67BBE84D17E4E4E8C594B1AF1449 
+{
+	int32_t ___value__;
+};
+struct FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8  : public Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F
+{
+	int32_t ___m_FailureReason;
+	String_t* ___m_Details;
+};
+struct IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B  : public RuntimeObject
+{
+	String_t* ___id;
+	int32_t ___period;
+	int32_t ___xu;
+	int32_t ___trialDays;
+	int32_t ___trialXu;
+	String_t* ___refPrice;
+	bool ___best;
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76  : public RuntimeObject
+{
+	Dictionary_2_t1CDD1E7F08101D48F492ACEE2FB221C189839C18* ___m_CatalogListings;
+	CatalogListing_tC4E89A5FBD6F52F0EC11E5C4C88B5082BBB87B90* ___m_BaseListing;
+	String_t* ___U3CuSkuU3Ek__BackingField;
+	int32_t ___U3CtypeU3Ek__BackingField;
+	RuntimeObject* ___U3CcatalogListingsU3Ek__BackingField;
+	String_t* ___U3CtransactionIDU3Ek__BackingField;
+	String_t* ___U3CappleOriginalTransactionIDU3Ek__BackingField;
+	bool ___U3CappleProductIsRestoredU3Ek__BackingField;
+	String_t* ___m_Receipt;
+};
+struct ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD  : public RuntimeObject
+{
+	String_t* ___U3CcatalogListingIdU3Ek__BackingField;
+	String_t* ___U3CidU3Ek__BackingField;
+	String_t* ___U3CstoreSpecificIdU3Ek__BackingField;
+	int32_t ___U3CtypeU3Ek__BackingField;
+	bool ___U3CenabledU3Ek__BackingField;
+	List_1_tA265F918639F90CCD79CA8254869495172C9BF18* ___m_Payouts;
+};
+struct PurchasesFetchFailureDescription_t63013CCCB919EEC32CC959B46190D43C08CA293C  : public RuntimeObject
+{
+	int32_t ___failureReason;
+	String_t* ___message;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75  : public RuntimeObject
+{
+	int32_t ___m_IsFreeTrial;
+	int32_t ___m_IsAutoRenewingSubscription;
+	bool ___m_IsAutoRenewingProduct;
+	int32_t ___m_IsIntroductoryPricePeriod;
+	String_t* ___m_ProductId;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___m_PurchaseDate;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___m_SubscriptionExpireDate;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___m_SubscriptionCancelDate;
+	String_t* ___m_SubscriptionRenewalProductId;
+	String_t* ___m_IntroductoryPrice;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___m_IntroductoryPricePeriod;
+	int64_t ___m_IntroductoryPriceCycles;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___m_FreeTrialPeriod;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___m_SubscriptionPeriod;
+	String_t* ___m_FreeTrialPeriodString;
+	String_t* ___m_SKUDetails;
+	bool ___m_SupportsTimeBasedFields;
+	int32_t ___m_IsAutoRenewCancelled;
+};
+struct U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C 
+{
+	int32_t ___U3CU3E1__state;
+	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
+	UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* ___U3CU3E4__this;
+	IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* ___c;
+	TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 ___U3CU3Eu__1;
+};
+struct Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74  : public MulticastDelegate_t
+{
+};
+struct Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3  : public MulticastDelegate_t
+{
+};
+struct Action_1_tBE5538667781E618B8E77753B19A6A0967172899  : public MulticastDelegate_t
+{
+};
+struct Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4  : public MulticastDelegate_t
+{
+};
+struct Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172  : public MulticastDelegate_t
+{
+};
+struct Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1  : public MulticastDelegate_t
+{
+};
+struct Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2  : public MulticastDelegate_t
+{
+};
+struct Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56  : public MulticastDelegate_t
+{
+};
+struct Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA  : public MulticastDelegate_t
+{
+};
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A  : public MulticastDelegate_t
+{
+};
+struct Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505  : public MulticastDelegate_t
+{
+};
+struct Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D  : public MulticastDelegate_t
+{
+};
+struct Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516  : public MulticastDelegate_t
+{
+};
+struct Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3  : public MulticastDelegate_t
+{
+};
+struct Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86  : public MulticastDelegate_t
+{
+};
+struct Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041  : public MulticastDelegate_t
+{
+};
+struct IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	bool ___enableIap;
+	int32_t ___dailyFreeXu;
+	String_t* ___termsUrl;
+	String_t* ___privacyUrl;
+	List_1_tE1242F2AD136535980F77E201E8C0BBEE8262B34* ___subscriptions;
+	List_1_tE1242F2AD136535980F77E201E8C0BBEE8262B34* ___packs;
+};
+struct List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312_StaticFields
+{
+	IPurchasedProductInfoU5BU5D_tEE9AEC2F26D1A8CBEEF1E08D59AF463174B5495A* ___s_emptyArray;
+};
+struct List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB_StaticFields
+{
+	IapEntitlementU5BU5D_t5454FAE1D22C70C60E7E92B2027C449E77D19C6D* ___s_emptyArray;
+};
+struct List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5_StaticFields
+{
+	ProductU5BU5D_tE81B9EA5AF42D35CED9E5F1A31843D77B9447B49* ___s_emptyArray;
+};
+struct List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D_StaticFields
+{
+	ProductDefinitionU5BU5D_t61C99AE57692BC139F457ACBD77ABB29FD8EFBEA* ___s_emptyArray;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E_StaticFields
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___s_emptyArray;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticFields
+{
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___invariant_culture_info;
+	RuntimeObject* ___shared_table_lock;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___default_current_culture;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentUICulture;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentCulture;
+	Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3* ___shared_by_number;
+	Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28* ___shared_by_name;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_UserPreferredCultureInfoInAppX;
+	bool ___IsTaiwanSku;
+};
+struct StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticFields
+{
+	Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 ___EnabledOverride;
+	IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* ___config;
+	RuntimeObject* ___Backend;
+	int32_t ___U3CStateU3Ek__BackingField;
+	Dictionary_2_tBCBE30DB7E29F9FCE3BDD2196FCFA56FD946A331* ___infos;
+	String_t* ___buying;
+	Action_1_tBA6D788C0EF80FC6BBCE955A92E44471833242B0* ___buyDone;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___Changed;
+	Action_1_tBB5A52E9AEFBC4F0C8D94D39CAD16BCB6B8B5929* ___Granted;
+	GameSession_tC2F0D947B948BC4D87E08EEA8FCA487CC387830A* ___SessionOverride;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_StaticFields
+{
+	int32_t ___s_taskIdCounter;
+	RuntimeObject* ___s_taskCompletionSentinel;
+	bool ___s_asyncDebuggingEnabled;
+	Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___s_taskCancelCallback;
+	Func_1_tD59A12717D79BFB403BF973694B1BE5B85474BD1* ___s_createContingentProperties;
+	TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0* ___U3CFactoryU3Ek__BackingField;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___U3CCompletedTaskU3Ek__BackingField;
+	Predicate_1_t7F48518B008C1472339EEEBABA3DE203FE1F26ED* ___s_IsExceptionObservedByParentPredicate;
+	ContextCallback_tE8AFBDBFCC040FDA8DA8C1EEFE9BD66B16BDA007* ___s_ecCallback;
+	Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12* ___s_IsTaskContinuationNullPredicate;
+	Dictionary_2_t403063CE4960B4F46C688912237C6A27E550FF55* ___s_currentActiveTasks;
+	RuntimeObject* ___s_activeTasksLock;
+};
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_ThreadStaticFields
+{
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___t_currentTask;
+	StackGuard_tACE063A1B7374BDF4AD472DE4585D05AD8745352* ___t_stackGuard;
+};
+struct U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields
+{
+	U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* ___U3CU3E9;
+	Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* ___U3CU3E9__5_0;
+	Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* ___U3CU3E9__5_1;
+	Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* ___U3CU3E9__5_2;
+	Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* ___U3CU3E9__5_3;
+	Action_1_tBE5538667781E618B8E77753B19A6A0967172899* ___U3CU3E9__5_4;
+	Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* ___U3CU3E9__5_7;
+	Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* ___U3CU3E9__6_0;
+	Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* ___U3CU3E9__14_0;
+	Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* ___U3CU3E9__15_0;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch;
+};
+struct Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_StaticFields
+{
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___Zero;
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___One;
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___MinusOne;
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___MaxValue;
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___MinValue;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_StaticFields
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___enumSeperatorCharArray;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Exception_t_StaticFields
+{
+	RuntimeObject* ___s_EDILock;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppSharedGenericObject* m_Items[1];
+
+	inline Il2CppSharedGenericObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Il2CppSharedGenericObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_Start_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_mF2C2F4C6958224231BC994198303D8AB3BD4AC9B (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Func_2__ctor_m1826B059AE05490949E13D5D65BAEF9B786B8882_gshared (Func_2_t9411B5EEDC5B4099FE9226A3C6B92CA846F8991D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Where_TisIl2CppSharedGenericObject_m60EAC1A330E00B2D7E6FD4AECBF783294EC34DF6_gshared (RuntimeObject* ___0_source, Func_2_t9411B5EEDC5B4099FE9226A3C6B92CA846F8991D* ___1_predicate, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Func_2__ctor_m9A091D2D3A9BB86C16A9FD560B3EC145822CDF1F_gshared (Func_2_tBE6BE5A4E4F7FED7B1EE3446A907877305B72A87* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Select_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_m6CD2C2EDE3A38CC4BF7342026F66B9A0E3D5A54A_gshared (RuntimeObject* ___0_source, Func_2_tBE6BE5A4E4F7FED7B1EE3446A907877305B72A87* ___1_selector, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* JsonUtility_FromJson_TisIl2CppSharedGenericObject_m4FD99228283D632E69F8A0B2E1EBED7287197604_gshared (String_t* ___0_json, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Cast_TisIl2CppSharedGenericObject_m5EBEC58BC8A46D3F5D4E71020D482980A51CD233_gshared (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Concat_TisIl2CppSharedGenericObject_m2EE74838B756D6482150937348F03D172370EC18_gshared (RuntimeObject* ___0_first, RuntimeObject* ___1_second, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_2__ctor_mB5572E607772B7B2F5615567C2BF27B61CACAE46_gshared (Action_2_t2CC39FB93932E7F6F276E00CB81D3D6E3D3C1F4D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerable_FirstOrDefault_TisIl2CppSharedGenericObject_m56F8705431D37A34AC14FDABF9C7D3E4045DB9EA_gshared (RuntimeObject* ___0_source, Func_2_t9411B5EEDC5B4099FE9226A3C6B92CA846F8991D* ___1_predicate, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerable_FirstOrDefault_TisIl2CppSharedGenericObject_m9F7051E9577414D0315A16D9A54A858820AA32A4_gshared (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, Il2CppSharedGenericObject* ___0_key, Il2CppSharedGenericObject** ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_m0952C8E8F9422199EC58A5AE5B6209F3B83AC190 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833* ___0_awaiter, U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* Enumerable_ToList_TisIl2CppSharedGenericObject_mFF96E16527D742B009531AEA8672FF89A8A379E2_gshared (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2 (Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend__ctor_mB04326864243B2EEFF2AF5BF9E1479C0671E2F75 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D AsyncVoidMethodBuilder_Create_m13D0B23DD350C14035918384E10AF641E6B9EE67 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_Start_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_mF2C2F4C6958224231BC994198303D8AB3BD4AC9B (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass6_0__ctor_m29BC8F2A7219EAE692C05A705CCA0F4E2C0A06B3 (U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StoreController_get_AppleStoreExtendedProductService_m11CE2193EF64FBFE43218B0E9B3440190053759C (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+inline void Func_2__ctor_mEB9B05FF5F99EA74169EE8BA841B79DE9910B4EE (Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86*, RuntimeObject*, intptr_t, const RuntimeMethod*))Func_2__ctor_m1826B059AE05490949E13D5D65BAEF9B786B8882_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline RuntimeObject* Enumerable_Where_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_m4C8CEA26D72467A98CEF631FBB0D11328EB3E099 (RuntimeObject* ___0_source, Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* ___1_predicate, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86*, const RuntimeMethod*))Enumerable_Where_TisIl2CppSharedGenericObject_m60EAC1A330E00B2D7E6FD4AECBF783294EC34DF6_gshared)(___0_source, ___1_predicate, method);
+}
+inline void Func_2__ctor_mBE22EDEDE7DAB9ECF6D855FF2FA403B7270A8C83 (Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041*, RuntimeObject*, intptr_t, const RuntimeMethod*))Func_2__ctor_m9A091D2D3A9BB86C16A9FD560B3EC145822CDF1F_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline RuntimeObject* Enumerable_Select_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_TisIapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_m95D02AFF7C14D976B4D33857730130D54DA0B11F (RuntimeObject* ___0_source, Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041* ___1_selector, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041*, const RuntimeMethod*))Enumerable_Select_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_m6CD2C2EDE3A38CC4BF7342026F66B9A0E3D5A54A_gshared)(___0_source, ___1_selector, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreIap_OnProducts_m1143B18809341A60AB618CD376AA8110EE73AF7C (RuntimeObject* ___0_list, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_FetchPurchases_m5DD5ED06C68FA046DD018A4CB9C5EAFAC8E7E89D (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+inline Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* JsonUtility_FromJson_TisIntro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117_mF56A20ED7E859F8709FD1B699D5A5CE69C1629EA (String_t* ___0_json, const RuntimeMethod* method)
+{
+	return ((  Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* (*) (String_t*, const RuntimeMethod*))JsonUtility_FromJson_TisIl2CppSharedGenericObject_m4FD99228283D632E69F8A0B2E1EBED7287197604_gshared)(___0_json, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Decimal_TryParse_mA3CAA172CC95A384FDB25A3FCEA91F9F1ABF23B6 (String_t* ___0_s, int32_t ___1_style, RuntimeObject* ___2_provider, Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F* ___3_result, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Decimal_op_Equality_m4778C6A5F0E0FA5CBEFBBCB9E5A34BBE3D2D0BB5 (Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___0_d1, Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___1_d2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_PurchaseProduct_mF140C20EB6830D81710BBDC98F6EE5140D73B719 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, String_t* ___0_catalogListingId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreIap_OnBuyFailed_m167CC238014ACC7833DD75F69A56A08FE4DBB17C (String_t* ___0_productId, bool ___1_cancelled, String_t* ___2_msg, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* UnityIapBackend_Sub_m3F38B388290188531A2B1D8C2D549543060D2D80 (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* ___0_o, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3 (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* ___0_o, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Order_get_Info_m00C5CEF797606F36178D40872C6D15342AF5DAFF_inline (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnityIapBackend_IsTrial_m08B719BED612EA51B05462507B6D2E44C1CBE7C0 (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* ___0_s, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D UnityIapBackend_Expires_m52613F7ECAE5FA80900C4C45CB9B1D5965A3DDA0 (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* ___0_s, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StoreIap_Deliver_m6B3FC61490EE1C8D0528D454CF64C6BCF9C4C4AB (String_t* ___0_productId, String_t* ___1_transactionId, bool ___2_trial, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___3_expiresUtc, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_ConfirmPurchase_m45AB6C238F83AB6F87656C1B9356F2809852661D (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* ___0_order, const RuntimeMethod* method) ;
+inline void List_1__ctor_mB59AE7E3188F2E2D2471061ECFF798E02D90EA1E (List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Orders_get_ConfirmedOrders_m6AC2201ADFC36C8C998BB09BEDFA88042D6D0E8C_inline (Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* __this, const RuntimeMethod* method) ;
+inline RuntimeObject* Enumerable_Cast_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_mA6FDD15010E6309491A9FB24551F5980692EB85C (RuntimeObject* ___0_source, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, const RuntimeMethod*))Enumerable_Cast_TisIl2CppSharedGenericObject_m5EBEC58BC8A46D3F5D4E71020D482980A51CD233_gshared)(___0_source, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Orders_get_PendingOrders_mBD8E533D15ED5A6C9CE3DA5EF3163CF35570CE78_inline (Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* __this, const RuntimeMethod* method) ;
+inline RuntimeObject* Enumerable_Concat_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_m9C0643DCDD7D84B361E1E7C12E897C55A2044FAD (RuntimeObject* ___0_first, RuntimeObject* ___1_second, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Enumerable_Concat_TisIl2CppSharedGenericObject_m2EE74838B756D6482150937348F03D172370EC18_gshared)(___0_first, ___1_second, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* IapConfig_Find_mCB24B258C6B02D6CDCE68D47A3AC6B6EC0397375 (IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* __this, String_t* ___0_id, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IapProduct_get_IsSub_m53C82D2B26A183D41F795CF642CC8F47EDC55706 (IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DateTime_op_GreaterThan_m8F1FA3C039A0148FC1500E790A77CB44F025EA9F (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_t1, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___1_t2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IapEntitlement__ctor_mA0EFEC60F039E1FBBF01B1F5BC62C1C23C20BD2D (IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* __this, const RuntimeMethod* method) ;
+inline void List_1_Add_mF26B9F02DE3FE4F3A2807E0DAA500ADA25AA3B59_inline (List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB* __this, IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB*, IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B*, const RuntimeMethod*))List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreIap_OnEntitlements_mED8F9A83A74230B2E3FEB109746CDD759F924AEF (RuntimeObject* ___0_active, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_EndRestore_m470D6FF43B115E0AA1E75C85E0EDCF6694575174 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, String_t* ___0_err, const RuntimeMethod* method) ;
+inline void Action_2__ctor_mA63888DA29B85D439999BB5CAACC65C2539BE191 (Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_2__ctor_mB5572E607772B7B2F5615567C2BF27B61CACAE46_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_RestoreTransactions_m729398208CE45CA4B59C131721AC56E4233F8D0C (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* ___0_callback, const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, String_t* ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, String_t*, const RuntimeMethod*))Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline)(__this, ___0_obj, method);
+}
+inline void Func_2__ctor_mD9882E4C47C2093465E31177886F9DC3A9003B2B (Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516*, RuntimeObject*, intptr_t, const RuntimeMethod*))Func_2__ctor_m1826B059AE05490949E13D5D65BAEF9B786B8882_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline RuntimeObject* Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8 (RuntimeObject* ___0_source, Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* ___1_predicate, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516*, const RuntimeMethod*))Enumerable_FirstOrDefault_TisIl2CppSharedGenericObject_m56F8705431D37A34AC14FDABF9C7D3E4045DB9EA_gshared)(___0_source, ___1_predicate, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Order_get_CartOrdered_m134E21BEDE41F469365E67B54F1132986016525A_inline (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* __this, const RuntimeMethod* method) ;
+inline CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* Enumerable_FirstOrDefault_TisCartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F_mD0A8B5253E14D9C2E6DB9DF4EF31E5F2CFDA8762 (RuntimeObject* ___0_source, const RuntimeMethod* method)
+{
+	return ((  CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* (*) (RuntimeObject*, const RuntimeMethod*))Enumerable_FirstOrDefault_TisIl2CppSharedGenericObject_m9F7051E9577414D0315A16D9A54A858820AA32A4_gshared)(___0_source, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* CartItem_get_Product_m1CEE0F7667AB0B7C4454FC03F60C44890FFEF9F9_inline (CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* Product_get_definition_m0B1DCF704219DD58B62DC2718C64D33DD690F92B (Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductDefinition_get_id_mB6D0D1382CB55ED6D3BB44669B66B83135E50C46_inline (ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SubscriptionInfo_IsFreeTrial_m126317CEB8F3FF527806E1F988DEC1A9821B3764_inline (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D SubscriptionInfo_GetExpireDate_m357D46BFE6E0A0A0AB3B43FD55EFD992C8902B05_inline (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_ToUniversalTime_m52CA1EAD0BE0A357BCACC38747ECA4A8810155A9 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* PurchasesFetchFailureDescription_get_Message_m04921547F0CE5D6865561C6F75F41F8FCD93285B_inline (PurchasesFetchFailureDescription_t63013CCCB919EEC32CC959B46190D43C08CA293C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mDE3149E7311EBC758950E1905B60A44C7A476792 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreIap_OnConnectFailed_m599D432297A4604636274173D876FAFF37BE287F (String_t* ___0_msg, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductFetchFailed_get_FailureReason_m7C5894879E36C1F6ABE644DD87B39B3468E3ACC6_inline (ProductFetchFailed_t264E61FA1462AB7154ECB0A1D68494FE2DC92C8A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t FailedOrder_get_FailureReason_m7D2EA6813A9EFB3801495F7FBAA3E0A3146EAB56_inline (FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* FailedOrder_get_Details_m541342A2CD35295A103C15595A666EC8EE56CA54_inline (FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m093934F71A9B351911EE46311674ED463B180006 (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, String_t* ___3_str3, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreIap_OnPending_m599C7181A30D524E4664D8973A646485D958F7B4 (String_t* ___0_productId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProductDefinition__ctor_m24C573195753BC64589938BF5445D6E7D9B5C77C (ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* __this, String_t* ___0_id, int32_t ___1_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Product_get_availableToPurchase_mAF43AA53EB74102E3B8CC5065292FD1CDA5D116B (Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IapStoreInfo__ctor_mE6B7B8C38C64A37CFC68A087F3E4BB96FCCA06C8 (IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductMetadata_t2D6C6454A305A6790D8903169E3B136EB13417E1* Product_get_metadata_m72DA1FE5EBC2909BEDA01D4F7DDDEEF64D9E0E2E (Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductMetadata_get_localizedPriceString_mDDD4F344D0224A9F27384E0F0D735BFF49B0AA43_inline (ProductMetadata_t2D6C6454A305A6790D8903169E3B136EB13417E1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductDefinition_get_storeSpecificId_m67EC5C2564476BD154C8164613AB62A4DBEADEAC_inline (ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* __this, const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, String_t* ___0_key, String_t** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, String_t*, String_t**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnityIapBackend_TrialEligible_m1AEA4F6C6308F690C00751E50E1015FC798CC008 (String_t* ___0_json, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* UnityIAPServices_StoreController_m1B898D9CDD2B8CEAC4D89B3999A013AD4A4D1AC8 (String_t* ___0_storeName, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m6F8AE2DAFD82DF0FF8A2E8C020A0BBF4A2B016D2 (Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnStoreDisconnected_mCE1BA367E11D08175E707D322422B4B2D650EE8C (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m39797D74AE0B624E4D079ACE161466CD9271043B (Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnProductsFetched_mCDE457EDF143E375E7823A5C47258CAB34D602FE (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m2C53B0DF93BCE72C2B0C14879613622B35F03920 (Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnProductsFetchFailed_m771CF66A048FAB2491B169D2013533B83E139738 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m76CCB8637763DCFB93671E9494678CA4AAB0380A (Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnPurchasePending_mA2D5219A0AE25A31C1E0EEBF51097D38231EB3A2 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m233586A47A6812F18137D840FEDC672C8CF63D4A (Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnPurchaseConfirmed_mFCB7918778D1599FC78FF0775226DB050CC00A89 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m116F4B20A88BABFD81A52D54401F3B5CE01CFA6A (Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnPurchaseDeferred_m5797E66268D7DFD3D45857CF3F05625B2AEA0270 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m0D41628397CD7619440678D544D8F2C8F65F74EA (Action_1_tBE5538667781E618B8E77753B19A6A0967172899* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tBE5538667781E618B8E77753B19A6A0967172899*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnPurchaseFailed_m4BAB516CBD9EF62FB49F4B667C20E0068E49A5C9 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_tBE5538667781E618B8E77753B19A6A0967172899* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m4239898D521F8FF9D97F39D721A5F9BABEDCC767 (Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnPurchasesFetched_mADAE6A39EA8FD65DD690E7F0131F46FFDFE6B401 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m926C9B45EBFE883F1F6068A0B7553F431CF582C3 (Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_add_OnPurchasesFetchFailed_mFBBD1952533189C48C32FC33E0DA4FEB32F3E077 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StoreController_get_AppleStoreExtendedPurchaseService_mF592E28C260BCE274240A069AA2830E13EC67145 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* StoreController_Connect_m2DF0BF222FE2BEE937D193929F9BDE9B34623214 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 Task_GetAwaiter_m08B368EAC939DD35D0AC428180822255A442CA29 (Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TaskAwaiter_get_IsCompleted_mC236D276FBE3A271B56EE13FCAF2C96E48453ED8 (TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_m0952C8E8F9422199EC58A5AE5B6209F3B83AC190 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833* ___0_awaiter, U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D (TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* IapConfig_get_All_m0D08BAFEAB2CA8FF3B93B7498F6CC8D7BAFFBA23 (IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* __this, const RuntimeMethod* method) ;
+inline void Func_2__ctor_m9CD8BBDBFFCAC1BC1F907D8D193672127A23106C (Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3*, RuntimeObject*, intptr_t, const RuntimeMethod*))Func_2__ctor_m9A091D2D3A9BB86C16A9FD560B3EC145822CDF1F_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline RuntimeObject* Enumerable_Select_TisIapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_m81C5D3217C6DBA1E6F8CFDF58F986D4BA6CF3B37 (RuntimeObject* ___0_source, Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* ___1_selector, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3*, const RuntimeMethod*))Enumerable_Select_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_m6CD2C2EDE3A38CC4BF7342026F66B9A0E3D5A54A_gshared)(___0_source, ___1_selector, method);
+}
+inline List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D* Enumerable_ToList_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_mB682B5BDD25822B4ED6A465FC73020798EC9C68E (RuntimeObject* ___0_source, const RuntimeMethod* method)
+{
+	return ((  List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D* (*) (RuntimeObject*, const RuntimeMethod*))Enumerable_ToList_TisIl2CppSharedGenericObject_mFF96E16527D742B009531AEA8672FF89A8A379E2_gshared)(___0_source, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoreController_FetchProducts_mB048CE4ECF9EBB8E3932599220BDC5BE0D27E7D6 (StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* __this, List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D* ___0_productDefinitions, RuntimeObject* ___1_retryPolicy, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectU3Ed__5_MoveNext_mC5EA3C6BEFFA5F46199637AC8A166D0A35ECA3F4 (U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectU3Ed__5_SetStateMachine_mCA1ABA360125DEFB19F62858E9D9175EF7CCA1EB (U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E*, Il2CppSharedGenericObject*, const RuntimeMethod*))List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared)(__this, ___0_item, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m9084000072E6F88A5097F1E6A8551C586D59335C (EmbeddedAttribute_t896A6016FD3D596572FB9A827E032AF7AD9308B2* __this, const RuntimeMethod* method) 
+{
+	{
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_mB66E9D2D861DA8429BE33C1DD00D9FB3BF093358 (NullableAttribute_t59F9E0CBCA9B0C45515C78D59E801C98F907F7E8* __this, uint8_t ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		uint8_t L_2 = ___0_p;
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)L_2);
+		__this->___NullableFlags = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___NullableFlags), (void*)L_1);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m627669CDB1D0420CE6D406B8096BDB01B04D0821 (NullableAttribute_t59F9E0CBCA9B0C45515C78D59E801C98F907F7E8* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_p, const RuntimeMethod* method) 
+{
+	{
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_p;
+		__this->___NullableFlags = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___NullableFlags), (void*)L_0);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_mC81D1622D194F5A36A775BF622BF4D6994459F8B (NullableContextAttribute_t9AE2895F195F1A8C02D009EFF334DB665905DCF0* __this, uint8_t ___0_p, const RuntimeMethod* method) 
+{
+	{
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		uint8_t L_0 = ___0_p;
+		__this->___Flag = L_0;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_Register_m9AC1BDD2D952E8AFBDE3A16998A53C9777BDD184 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	{
+		UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_0 = (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194*)il2cpp_codegen_object_new(UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194_il2cpp_TypeInfo_var);
+		UnityIapBackend__ctor_mB04326864243B2EEFF2AF5BF9E1479C0671E2F75(L_0, NULL);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticFields*)il2cpp_codegen_static_fields_for(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var))->___Backend = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticFields*)il2cpp_codegen_static_fields_for(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var))->___Backend), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_Connect_mEFF070F1DDB9AF74912A4CED76BA87F6675047C7 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* ___0_c, const RuntimeMethod* method) 
+{
+	U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D L_0;
+		L_0 = AsyncVoidMethodBuilder_Create_m13D0B23DD350C14035918384E10AF641E6B9EE67(NULL);
+		(&V_0)->___U3CU3Et__builder = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_synchronizationContext), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_stateMachine), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_defaultContextAction), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_task), (void*)NULL);
+		#endif
+		(&V_0)->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___U3CU3E4__this), (void*)__this);
+		IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* L_1 = ___0_c;
+		(&V_0)->___c = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___c), (void*)L_1);
+		(&V_0)->___U3CU3E1__state = (-1);
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_2 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&(&V_0)->___U3CU3Et__builder);
+		AsyncVoidMethodBuilder_Start_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_mF2C2F4C6958224231BC994198303D8AB3BD4AC9B(L_2, (&V_0), NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_OnProducts_mC1BCA5A700D4DD53403D3D57995CECCD72E55A93 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5* ___0_products, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Select_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_TisIapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_m95D02AFF7C14D976B4D33857730130D54DA0B11F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Where_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_m4C8CEA26D72467A98CEF631FBB0D11328EB3E099_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAppleStoreExtendedProductService_tA84A90E433E78BDCB7B92164002EDC7E6B5996D7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3COnProductsU3Eb__6_0_m528DAC3345B37C3565A98A1DA9F928157D9BE7CF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass6_0_U3COnProductsU3Eb__1_mF7877E6F99F01292FA279557A58E2733BB794BAA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	CHECKED_LOCAL(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit);
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* V_0 = NULL;
+	Exception_t* V_1 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	RuntimeObject* G_B3_0 = NULL;
+	U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* G_B3_1 = NULL;
+	RuntimeObject* G_B2_0 = NULL;
+	U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* G_B2_1 = NULL;
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* G_B4_0 = NULL;
+	U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* G_B4_1 = NULL;
+	Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* G_B8_0 = NULL;
+	List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5* G_B8_1 = NULL;
+	Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* G_B7_0 = NULL;
+	List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5* G_B7_1 = NULL;
+	{
+		U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* L_0 = (U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass6_0__ctor_m29BC8F2A7219EAE692C05A705CCA0F4E2C0A06B3(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* L_1 = V_0;
+		NullCheck(L_1);
+		L_1->___intro = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___intro), (void*)(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)NULL);
+	}
+	try
+	{
+		{
+			U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* L_2 = V_0;
+			StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_3 = __this->___store;
+			NullCheck(L_3);
+			RuntimeObject* L_4;
+			L_4 = StoreController_get_AppleStoreExtendedProductService_m11CE2193EF64FBFE43218B0E9B3440190053759C(L_3, NULL);
+			RuntimeObject* L_5 = L_4;
+			if (L_5)
+			{
+				G_B3_0 = L_5;
+				G_B3_1 = L_2;
+				goto IL_0020_1;
+			}
+			G_B2_0 = L_5;
+			G_B2_1 = L_2;
+		}
+		{
+			G_B4_0 = ((Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)(NULL));
+			G_B4_1 = G_B2_1;
+			goto IL_0025_1;
+		}
+
+IL_0020_1:
+		{
+			NullCheck(G_B3_0);
+			Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_6;
+			L_6 = InterfaceFuncInvoker0< Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* >::Invoke(0, IAppleStoreExtendedProductService_tA84A90E433E78BDCB7B92164002EDC7E6B5996D7_il2cpp_TypeInfo_var, G_B3_0);
+			G_B4_0 = L_6;
+			G_B4_1 = G_B3_1;
+		}
+
+IL_0025_1:
+		{
+			NullCheck(G_B4_1);
+			G_B4_1->___intro = G_B4_0;
+			Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___intro), (void*)G_B4_0);
+			goto IL_0044;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (Exception_t_il2cpp_TypeInfo_var, il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_002c;
+		}
+		throw e;
+	}
+
+CATCH_002c:
+	{
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_1 = L_7;
+		Exception_t* L_8 = V_1;
+		NullCheck(L_8);
+		String_t* L_9;
+		L_9 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_8);
+		String_t* L_10;
+		L_10 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral16731979C04FB8F16F583E6FDAF62BF8BA5A4B1F)), L_9, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_10, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0044;
+	}
+
+IL_0044:
+	{
+		List_1_t2801F698EAD8786A7B70E25C1DAD1A8801E530C5* L_11 = ___0_products;
+		CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* L_12 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__6_0;
+		Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* L_13 = L_12;
+		if (L_13)
+		{
+			G_B8_0 = L_13;
+			G_B8_1 = L_11;
+			goto IL_0064;
+		}
+		G_B7_0 = L_13;
+		G_B7_1 = L_11;
+	}
+	{
+		CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_14 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* L_15 = (Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86*)il2cpp_codegen_object_new(Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86_il2cpp_TypeInfo_var);
+		Func_2__ctor_mEB9B05FF5F99EA74169EE8BA841B79DE9910B4EE(L_15, L_14, (intptr_t)((void*)U3CU3Ec_U3COnProductsU3Eb__6_0_m528DAC3345B37C3565A98A1DA9F928157D9BE7CF_RuntimeMethod_var), NULL);
+		Func_2_t2B539365183E500E62EED28CBA4D3F8F80371E86* L_16 = L_15;
+		((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__6_0 = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__6_0), (void*)L_16);
+		G_B8_0 = L_16;
+		G_B8_1 = G_B7_1;
+	}
+
+IL_0064:
+	{
+		RuntimeObject* L_17;
+		L_17 = Enumerable_Where_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_m4C8CEA26D72467A98CEF631FBB0D11328EB3E099(G_B8_1, G_B8_0, Enumerable_Where_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_m4C8CEA26D72467A98CEF631FBB0D11328EB3E099_RuntimeMethod_var);
+		U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* L_18 = V_0;
+		Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041* L_19 = (Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041*)il2cpp_codegen_object_new(Func_2_t37DC2DB8BB791A7D77BDF5FBE0C23FF5A3373041_il2cpp_TypeInfo_var);
+		Func_2__ctor_mBE22EDEDE7DAB9ECF6D855FF2FA403B7270A8C83(L_19, L_18, (intptr_t)((void*)U3CU3Ec__DisplayClass6_0_U3COnProductsU3Eb__1_mF7877E6F99F01292FA279557A58E2733BB794BAA_RuntimeMethod_var), NULL);
+		RuntimeObject* L_20;
+		L_20 = Enumerable_Select_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_TisIapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_m95D02AFF7C14D976B4D33857730130D54DA0B11F(L_17, L_19, Enumerable_Select_TisProduct_tD279BF775D345330FEE8405D2F53EC5D6B971C76_TisIapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_m95D02AFF7C14D976B4D33857730130D54DA0B11F_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnProducts_m1143B18809341A60AB618CD376AA8110EE73AF7C(L_20, NULL);
+		StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_21 = __this->___store;
+		NullCheck(L_21);
+		StoreController_FetchPurchases_m5DD5ED06C68FA046DD018A4CB9C5EAFAC8E7E89D(L_21, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnityIapBackend_TrialEligible_m1AEA4F6C6308F690C00751E50E1015FC798CC008 (String_t* ___0_json, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisIntro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117_mF56A20ED7E859F8709FD1B699D5A5CE69C1629EA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
+	CHECKED_LOCAL(Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_StaticInit);
+	Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* V_0 = NULL;
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		String_t* L_0 = ___0_json;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_000a:
+	{
+		String_t* L_2 = ___0_json;
+		Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* L_3;
+		L_3 = JsonUtility_FromJson_TisIntro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117_mF56A20ED7E859F8709FD1B699D5A5CE69C1629EA(L_2, JsonUtility_FromJson_TisIntro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117_mF56A20ED7E859F8709FD1B699D5A5CE69C1629EA_RuntimeMethod_var);
+		V_0 = L_3;
+		Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* L_5 = V_0;
+		NullCheck(L_5);
+		String_t* L_6 = L_5->___isEligibleForIntroOffer;
+		bool L_7;
+		L_7 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_6, _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2, NULL);
+		if (!L_7)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* L_8 = V_0;
+		NullCheck(L_8);
+		String_t* L_9 = L_8->___numberOfUnits;
+		bool L_10;
+		L_10 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_9, NULL);
+		if (L_10)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* L_11 = V_0;
+		NullCheck(L_11);
+		String_t* L_12 = L_11->___introductoryPrice;
+		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_13;
+		L_13 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		CHECKED_LOCAL_INIT(Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_StaticInit,(Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_14;
+		L_14 = Decimal_TryParse_mA3CAA172CC95A384FDB25A3FCEA91F9F1ABF23B6(L_12, ((int32_t)511), L_13, (&V_1), NULL);
+		if (!L_14)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F L_15 = V_1;
+		CHECKED_LOCAL_INIT(Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_StaticInit,(Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F L_16 = ((Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_StaticFields*)il2cpp_codegen_static_fields_for(Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var))->___Zero;
+		bool L_17;
+		L_17 = Decimal_op_Equality_m4778C6A5F0E0FA5CBEFBBCB9E5A34BBE3D2D0BB5(L_15, L_16, NULL);
+		return L_17;
+	}
+
+IL_0058:
+	{
+		return (bool)0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_Buy_m3D1E6C6ECBCE474F3A0166886ABBA2C129F2D24B (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, String_t* ___0_productId, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	Exception_t* V_0 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{
+		StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_0 = __this->___store;
+		String_t* L_1 = ___0_productId;
+		NullCheck(L_0);
+		StoreController_PurchaseProduct_mF140C20EB6830D81710BBDC98F6EE5140D73B719(L_0, L_1, NULL);
+		goto IL_001e;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (Exception_t_il2cpp_TypeInfo_var, il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_000e;
+		}
+		throw e;
+	}
+
+CATCH_000e:
+	{
+		Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_0 = L_2;
+		String_t* L_3 = ___0_productId;
+		Exception_t* L_4 = V_0;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_4);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnBuyFailed_m167CC238014ACC7833DD75F69A56A08FE4DBB17C(L_3, (bool)0, L_5, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_OnPaid_m7421A3332CF19344D11485BA03AD5509BE2DE115 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* ___0_order, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral53BBD1BBDC8A624DC05DF9651DBA6554CF4D0938);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* V_0 = NULL;
+	{
+		PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* L_0 = ___0_order;
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_1;
+		L_1 = UnityIapBackend_Sub_m3F38B388290188531A2B1D8C2D549543060D2D80(L_0, NULL);
+		V_0 = L_1;
+		PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* L_2 = ___0_order;
+		String_t* L_3;
+		L_3 = UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3(L_2, NULL);
+		PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* L_4 = ___0_order;
+		NullCheck(L_4);
+		RuntimeObject* L_5;
+		L_5 = Order_get_Info_m00C5CEF797606F36178D40872C6D15342AF5DAFF_inline(L_4, NULL);
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = InterfaceFuncInvoker0< String_t* >::Invoke(4, IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var, L_5);
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_7 = V_0;
+		bool L_8;
+		L_8 = UnityIapBackend_IsTrial_m08B719BED612EA51B05462507B6D2E44C1CBE7C0(L_7, NULL);
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_9 = V_0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_10;
+		L_10 = UnityIapBackend_Expires_m52613F7ECAE5FA80900C4C45CB9B1D5965A3DDA0(L_9, NULL);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_11;
+		L_11 = StoreIap_Deliver_m6B3FC61490EE1C8D0528D454CF64C6BCF9C4C4AB(L_3, L_6, L_8, L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_12 = __this->___store;
+		PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* L_13 = ___0_order;
+		NullCheck(L_12);
+		StoreController_ConfirmPurchase_m45AB6C238F83AB6F87656C1B9356F2809852661D(L_12, L_13, NULL);
+		return;
+	}
+
+IL_0038:
+	{
+		PendingOrder_tA824D1CD7AE6E3362EFE213FDA0228EC4889A4B1* L_14 = ___0_order;
+		String_t* L_15;
+		L_15 = UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3(L_14, NULL);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnBuyFailed_m167CC238014ACC7833DD75F69A56A08FE4DBB17C(L_15, (bool)0, _stringLiteral53BBD1BBDC8A624DC05DF9651DBA6554CF4D0938, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_OnPurchases_mCF119B540C20C59AEDDE43797E1BEABCF1A20174 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* ___0_orders, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Cast_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_mA6FDD15010E6309491A9FB24551F5980692EB85C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Concat_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_m9C0643DCDD7D84B361E1E7C12E897C55A2044FAD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_t08B0645CC1DA9DCB872904100C54313EFD405262_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_tFD0D0803A181170868F6E613A0C34AD42F9225B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mF26B9F02DE3FE4F3A2807E0DAA500ADA25AA3B59_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mB59AE7E3188F2E2D2471061ECFF798E02D90EA1E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* V_2 = NULL;
+	String_t* V_3 = NULL;
+	IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* V_4 = NULL;
+	SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* V_5 = NULL;
+	{
+		List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB* L_0 = (List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB*)il2cpp_codegen_object_new(List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB_il2cpp_TypeInfo_var);
+		List_1__ctor_mB59AE7E3188F2E2D2471061ECFF798E02D90EA1E(L_0, List_1__ctor_mB59AE7E3188F2E2D2471061ECFF798E02D90EA1E_RuntimeMethod_var);
+		V_0 = L_0;
+		Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* L_1 = ___0_orders;
+		NullCheck(L_1);
+		RuntimeObject* L_2;
+		L_2 = Orders_get_ConfirmedOrders_m6AC2201ADFC36C8C998BB09BEDFA88042D6D0E8C_inline(L_1, NULL);
+		RuntimeObject* L_3;
+		L_3 = Enumerable_Cast_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_mA6FDD15010E6309491A9FB24551F5980692EB85C(L_2, Enumerable_Cast_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_mA6FDD15010E6309491A9FB24551F5980692EB85C_RuntimeMethod_var);
+		Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* L_4 = ___0_orders;
+		NullCheck(L_4);
+		RuntimeObject* L_5;
+		L_5 = Orders_get_PendingOrders_mBD8E533D15ED5A6C9CE3DA5EF3163CF35570CE78_inline(L_4, NULL);
+		RuntimeObject* L_6;
+		L_6 = Enumerable_Concat_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_m9C0643DCDD7D84B361E1E7C12E897C55A2044FAD(L_3, L_5, Enumerable_Concat_TisOrder_tD1825298A09BBF359EC2F7B272C72E11C0508A4F_m9C0643DCDD7D84B361E1E7C12E897C55A2044FAD_RuntimeMethod_var);
+		NullCheck(L_6);
+		RuntimeObject* L_7;
+		L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IEnumerable_1_t08B0645CC1DA9DCB872904100C54313EFD405262_il2cpp_TypeInfo_var, L_6);
+		V_1 = L_7;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00b5:
+			{
+				{
+					RuntimeObject* L_8 = V_1;
+					if (!L_8)
+					{
+						goto IL_00be;
+					}
+				}
+				{
+					RuntimeObject* L_9 = V_1;
+					NullCheck(L_9);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_9);
+				}
+
+IL_00be:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				goto IL_00a8_1;
+			}
+
+IL_0027_1:
+			{
+				RuntimeObject* L_10 = V_1;
+				NullCheck(L_10);
+				Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_11;
+				L_11 = InterfaceFuncInvoker0< Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* >::Invoke(0, IEnumerator_1_tFD0D0803A181170868F6E613A0C34AD42F9225B1_il2cpp_TypeInfo_var, L_10);
+				V_2 = L_11;
+				Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_12 = V_2;
+				String_t* L_13;
+				L_13 = UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3(L_12, NULL);
+				V_3 = L_13;
+				IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* L_14 = __this->___config;
+				String_t* L_15 = V_3;
+				NullCheck(L_14);
+				IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* L_16;
+				L_16 = IapConfig_Find_mCB24B258C6B02D6CDCE68D47A3AC6B6EC0397375(L_14, L_15, NULL);
+				V_4 = L_16;
+				IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* L_17 = V_4;
+				if (!L_17)
+				{
+					goto IL_00a8_1;
+				}
+			}
+			{
+				IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* L_18 = V_4;
+				NullCheck(L_18);
+				bool L_19;
+				L_19 = IapProduct_get_IsSub_m53C82D2B26A183D41F795CF642CC8F47EDC55706(L_18, NULL);
+				if (!L_19)
+				{
+					goto IL_00a8_1;
+				}
+			}
+			{
+				Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_20 = V_2;
+				SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_21;
+				L_21 = UnityIapBackend_Sub_m3F38B388290188531A2B1D8C2D549543060D2D80(L_20, NULL);
+				V_5 = L_21;
+				SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_22 = V_5;
+				DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_23;
+				L_23 = UnityIapBackend_Expires_m52613F7ECAE5FA80900C4C45CB9B1D5965A3DDA0(L_22, NULL);
+				CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_24;
+				L_24 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
+				bool L_25;
+				L_25 = DateTime_op_GreaterThan_m8F1FA3C039A0148FC1500E790A77CB44F025EA9F(L_23, L_24, NULL);
+				if (!L_25)
+				{
+					goto IL_00a8_1;
+				}
+			}
+			{
+				List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB* L_26 = V_0;
+				IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* L_27 = (IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B*)il2cpp_codegen_object_new(IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B_il2cpp_TypeInfo_var);
+				IapEntitlement__ctor_mA0EFEC60F039E1FBBF01B1F5BC62C1C23C20BD2D(L_27, NULL);
+				IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* L_28 = L_27;
+				String_t* L_29 = V_3;
+				NullCheck(L_28);
+				L_28->___productId = L_29;
+				Il2CppCodeGenWriteBarrier((void**)(&L_28->___productId), (void*)L_29);
+				IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* L_30 = L_28;
+				Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_31 = V_2;
+				NullCheck(L_31);
+				RuntimeObject* L_32;
+				L_32 = Order_get_Info_m00C5CEF797606F36178D40872C6D15342AF5DAFF_inline(L_31, NULL);
+				NullCheck(L_32);
+				String_t* L_33;
+				L_33 = InterfaceFuncInvoker0< String_t* >::Invoke(4, IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var, L_32);
+				NullCheck(L_30);
+				L_30->___transactionId = L_33;
+				Il2CppCodeGenWriteBarrier((void**)(&L_30->___transactionId), (void*)L_33);
+				IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* L_34 = L_30;
+				SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_35 = V_5;
+				bool L_36;
+				L_36 = UnityIapBackend_IsTrial_m08B719BED612EA51B05462507B6D2E44C1CBE7C0(L_35, NULL);
+				NullCheck(L_34);
+				L_34->___trial = L_36;
+				IapEntitlement_t18CFBE18D3FC9A813FC0DCB2D56CE2202A2B5D1B* L_37 = L_34;
+				SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_38 = V_5;
+				DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_39;
+				L_39 = UnityIapBackend_Expires_m52613F7ECAE5FA80900C4C45CB9B1D5965A3DDA0(L_38, NULL);
+				NullCheck(L_37);
+				L_37->___expiresUtc = L_39;
+				NullCheck(L_26);
+				List_1_Add_mF26B9F02DE3FE4F3A2807E0DAA500ADA25AA3B59_inline(L_26, L_37, List_1_Add_mF26B9F02DE3FE4F3A2807E0DAA500ADA25AA3B59_RuntimeMethod_var);
+			}
+
+IL_00a8_1:
+			{
+				RuntimeObject* L_40 = V_1;
+				NullCheck(L_40);
+				bool L_41;
+				L_41 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_40);
+				if (L_41)
+				{
+					goto IL_0027_1;
+				}
+			}
+			{
+				goto IL_00bf;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00bf:
+	{
+		List_1_tF0E51B1329C361B190B621BACF0B0EAD905244BB* L_42 = V_0;
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnEntitlements_mED8F9A83A74230B2E3FEB109746CDD759F924AEF(L_42, NULL);
+		UnityIapBackend_EndRestore_m470D6FF43B115E0AA1E75C85E0EDCF6694575174(__this, (String_t*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_Restore_mC4C1F9AF5AB9F4672B8B89EAD83C3789770E8A08 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_done, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_U3CRestoreU3Eb__12_0_mFE0DB4CC0045EC6C41E7DAD47002CA3C0253D8D9_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = ___0_done;
+		__this->___restoreDone = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___restoreDone), (void*)L_0);
+		StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_1 = __this->___store;
+		Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* L_2 = (Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D*)il2cpp_codegen_object_new(Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D_il2cpp_TypeInfo_var);
+		Action_2__ctor_mA63888DA29B85D439999BB5CAACC65C2539BE191(L_2, __this, (intptr_t)((void*)UnityIapBackend_U3CRestoreU3Eb__12_0_mFE0DB4CC0045EC6C41E7DAD47002CA3C0253D8D9_RuntimeMethod_var), NULL);
+		NullCheck(L_1);
+		StoreController_RestoreTransactions_m729398208CE45CA4B59C131721AC56E4233F8D0C(L_1, L_2, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_EndRestore_m470D6FF43B115E0AA1E75C85E0EDCF6694575174 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, String_t* ___0_err, const RuntimeMethod* method) 
+{
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___restoreDone;
+		__this->___restoreDone = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___restoreDone), (void*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)NULL);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_0012;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_0012:
+	{
+		String_t* L_2 = ___0_err;
+		NullCheck(G_B2_0);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B2_0, L_2, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3 (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* ___0_o, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_FirstOrDefault_TisCartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F_mD0A8B5253E14D9C2E6DB9DF4EF31E5F2CFDA8762_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICart_t54844F3BE8B3D7FDCD3505D0F05B4E1C5F4DFAB5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CProductIdU3Eb__14_0_mD02A5B06ECCA1A0DD9648859F1D00ED523494065_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit);
+	RuntimeObject* G_B9_0 = NULL;
+	RuntimeObject* G_B4_0 = NULL;
+	RuntimeObject* G_B3_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B6_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B5_0 = NULL;
+	Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* G_B8_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B8_1 = NULL;
+	Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* G_B7_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B7_1 = NULL;
+	RuntimeObject* G_B11_0 = NULL;
+	RuntimeObject* G_B10_0 = NULL;
+	String_t* G_B12_0 = NULL;
+	String_t* G_B24_0 = NULL;
+	String_t* G_B13_0 = NULL;
+	RuntimeObject* G_B17_0 = NULL;
+	RuntimeObject* G_B16_0 = NULL;
+	RuntimeObject* G_B19_0 = NULL;
+	RuntimeObject* G_B18_0 = NULL;
+	CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* G_B21_0 = NULL;
+	CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* G_B20_0 = NULL;
+	Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* G_B23_0 = NULL;
+	Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* G_B22_0 = NULL;
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_0 = ___0_o;
+		if (L_0)
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		G_B9_0 = ((RuntimeObject*)(NULL));
+		goto IL_0043;
+	}
+
+IL_0006:
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_1 = ___0_o;
+		NullCheck(L_1);
+		RuntimeObject* L_2;
+		L_2 = Order_get_Info_m00C5CEF797606F36178D40872C6D15342AF5DAFF_inline(L_1, NULL);
+		RuntimeObject* L_3 = L_2;
+		if (L_3)
+		{
+			G_B4_0 = L_3;
+			goto IL_0013;
+		}
+		G_B3_0 = L_3;
+	}
+	{
+		G_B9_0 = ((RuntimeObject*)(NULL));
+		goto IL_0043;
+	}
+
+IL_0013:
+	{
+		NullCheck(G_B4_0);
+		List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* L_4;
+		L_4 = InterfaceFuncInvoker0< List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* >::Invoke(1, IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var, G_B4_0);
+		List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* L_5 = L_4;
+		if (L_5)
+		{
+			G_B6_0 = L_5;
+			goto IL_001f;
+		}
+		G_B5_0 = L_5;
+	}
+	{
+		G_B9_0 = ((RuntimeObject*)(NULL));
+		goto IL_0043;
+	}
+
+IL_001f:
+	{
+		CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_6 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__14_0;
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_7 = L_6;
+		if (L_7)
+		{
+			G_B8_0 = L_7;
+			G_B8_1 = G_B6_0;
+			goto IL_003e;
+		}
+		G_B7_0 = L_7;
+		G_B7_1 = G_B6_0;
+	}
+	{
+		CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_8 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_9 = (Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516*)il2cpp_codegen_object_new(Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516_il2cpp_TypeInfo_var);
+		Func_2__ctor_mD9882E4C47C2093465E31177886F9DC3A9003B2B(L_9, L_8, (intptr_t)((void*)U3CU3Ec_U3CProductIdU3Eb__14_0_mD02A5B06ECCA1A0DD9648859F1D00ED523494065_RuntimeMethod_var), NULL);
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_10 = L_9;
+		((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__14_0 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__14_0), (void*)L_10);
+		G_B8_0 = L_10;
+		G_B8_1 = G_B7_1;
+	}
+
+IL_003e:
+	{
+		RuntimeObject* L_11;
+		L_11 = Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8(G_B8_1, G_B8_0, Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8_RuntimeMethod_var);
+		G_B9_0 = L_11;
+	}
+
+IL_0043:
+	{
+		RuntimeObject* L_12 = G_B9_0;
+		if (L_12)
+		{
+			G_B11_0 = L_12;
+			goto IL_004a;
+		}
+		G_B10_0 = L_12;
+	}
+	{
+		G_B12_0 = ((String_t*)(NULL));
+		goto IL_004f;
+	}
+
+IL_004a:
+	{
+		NullCheck(G_B11_0);
+		String_t* L_13;
+		L_13 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var, G_B11_0);
+		G_B12_0 = L_13;
+	}
+
+IL_004f:
+	{
+		String_t* L_14 = G_B12_0;
+		if (L_14)
+		{
+			G_B24_0 = L_14;
+			goto IL_008f;
+		}
+		G_B13_0 = L_14;
+	}
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_15 = ___0_o;
+		if (L_15)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		return (String_t*)NULL;
+	}
+
+IL_0058:
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_16 = ___0_o;
+		NullCheck(L_16);
+		RuntimeObject* L_17;
+		L_17 = Order_get_CartOrdered_m134E21BEDE41F469365E67B54F1132986016525A_inline(L_16, NULL);
+		RuntimeObject* L_18 = L_17;
+		if (L_18)
+		{
+			G_B17_0 = L_18;
+			goto IL_0064;
+		}
+		G_B16_0 = L_18;
+	}
+	{
+		return (String_t*)NULL;
+	}
+
+IL_0064:
+	{
+		NullCheck(G_B17_0);
+		RuntimeObject* L_19;
+		L_19 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ICart_t54844F3BE8B3D7FDCD3505D0F05B4E1C5F4DFAB5_il2cpp_TypeInfo_var, G_B17_0);
+		RuntimeObject* L_20 = L_19;
+		if (L_20)
+		{
+			G_B19_0 = L_20;
+			goto IL_006f;
+		}
+		G_B18_0 = L_20;
+	}
+	{
+		return (String_t*)NULL;
+	}
+
+IL_006f:
+	{
+		CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* L_21;
+		L_21 = Enumerable_FirstOrDefault_TisCartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F_mD0A8B5253E14D9C2E6DB9DF4EF31E5F2CFDA8762(G_B19_0, Enumerable_FirstOrDefault_TisCartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F_mD0A8B5253E14D9C2E6DB9DF4EF31E5F2CFDA8762_RuntimeMethod_var);
+		CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* L_22 = L_21;
+		if (L_22)
+		{
+			G_B21_0 = L_22;
+			goto IL_007a;
+		}
+		G_B20_0 = L_22;
+	}
+	{
+		return (String_t*)NULL;
+	}
+
+IL_007a:
+	{
+		NullCheck(G_B21_0);
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_23;
+		L_23 = CartItem_get_Product_m1CEE0F7667AB0B7C4454FC03F60C44890FFEF9F9_inline(G_B21_0, NULL);
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_24 = L_23;
+		if (L_24)
+		{
+			G_B23_0 = L_24;
+			goto IL_0085;
+		}
+		G_B22_0 = L_24;
+	}
+	{
+		return (String_t*)NULL;
+	}
+
+IL_0085:
+	{
+		NullCheck(G_B23_0);
+		ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* L_25;
+		L_25 = Product_get_definition_m0B1DCF704219DD58B62DC2718C64D33DD690F92B(G_B23_0, NULL);
+		NullCheck(L_25);
+		String_t* L_26;
+		L_26 = ProductDefinition_get_id_mB6D0D1382CB55ED6D3BB44669B66B83135E50C46_inline(L_25, NULL);
+		G_B24_0 = L_26;
+	}
+
+IL_008f:
+	{
+		return G_B24_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* UnityIapBackend_Sub_m3F38B388290188531A2B1D8C2D549543060D2D80 (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* ___0_o, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CSubU3Eb__15_0_m79BB7250199C6940D9AD2A9450E5601BC5DEE751_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit);
+	RuntimeObject* G_B4_0 = NULL;
+	RuntimeObject* G_B3_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B6_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B5_0 = NULL;
+	Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* G_B8_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B8_1 = NULL;
+	Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* G_B7_0 = NULL;
+	List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* G_B7_1 = NULL;
+	RuntimeObject* G_B10_0 = NULL;
+	RuntimeObject* G_B9_0 = NULL;
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_0 = ___0_o;
+		if (L_0)
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		return (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75*)NULL;
+	}
+
+IL_0005:
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_1 = ___0_o;
+		NullCheck(L_1);
+		RuntimeObject* L_2;
+		L_2 = Order_get_Info_m00C5CEF797606F36178D40872C6D15342AF5DAFF_inline(L_1, NULL);
+		RuntimeObject* L_3 = L_2;
+		if (L_3)
+		{
+			G_B4_0 = L_3;
+			goto IL_0011;
+		}
+		G_B3_0 = L_3;
+	}
+	{
+		return (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75*)NULL;
+	}
+
+IL_0011:
+	{
+		NullCheck(G_B4_0);
+		List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* L_4;
+		L_4 = InterfaceFuncInvoker0< List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* >::Invoke(1, IOrderInfo_t8F6EE055337893DD2EA2A1E2F9AA581DF29C52F0_il2cpp_TypeInfo_var, G_B4_0);
+		List_1_t9694A559CA2D0433E8BF323BF6D22FD19557A312* L_5 = L_4;
+		if (L_5)
+		{
+			G_B6_0 = L_5;
+			goto IL_001c;
+		}
+		G_B5_0 = L_5;
+	}
+	{
+		return (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75*)NULL;
+	}
+
+IL_001c:
+	{
+		CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_6 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__15_0;
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_7 = L_6;
+		if (L_7)
+		{
+			G_B8_0 = L_7;
+			G_B8_1 = G_B6_0;
+			goto IL_003b;
+		}
+		G_B7_0 = L_7;
+		G_B7_1 = G_B6_0;
+	}
+	{
+		CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_8 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_9 = (Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516*)il2cpp_codegen_object_new(Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516_il2cpp_TypeInfo_var);
+		Func_2__ctor_mD9882E4C47C2093465E31177886F9DC3A9003B2B(L_9, L_8, (intptr_t)((void*)U3CU3Ec_U3CSubU3Eb__15_0_m79BB7250199C6940D9AD2A9450E5601BC5DEE751_RuntimeMethod_var), NULL);
+		Func_2_tC10168CA4F50B579B1A2B5318F8B92E59C218516* L_10 = L_9;
+		((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__15_0 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__15_0), (void*)L_10);
+		G_B8_0 = L_10;
+		G_B8_1 = G_B7_1;
+	}
+
+IL_003b:
+	{
+		RuntimeObject* L_11;
+		L_11 = Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8(G_B8_1, G_B8_0, Enumerable_FirstOrDefault_TisIPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_mEA3A3AD037773EE7EB36D663EBAB96DBED29E3F8_RuntimeMethod_var);
+		RuntimeObject* L_12 = L_11;
+		if (L_12)
+		{
+			G_B10_0 = L_12;
+			goto IL_0046;
+		}
+		G_B9_0 = L_12;
+	}
+	{
+		return (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75*)NULL;
+	}
+
+IL_0046:
+	{
+		NullCheck(G_B10_0);
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_13;
+		L_13 = InterfaceFuncInvoker0< SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* >::Invoke(1, IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var, G_B10_0);
+		return L_13;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnityIapBackend_IsTrial_m08B719BED612EA51B05462507B6D2E44C1CBE7C0 (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* ___0_s, const RuntimeMethod* method) 
+{
+	{
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_0 = ___0_s;
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_1 = ___0_s;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = SubscriptionInfo_IsFreeTrial_m126317CEB8F3FF527806E1F988DEC1A9821B3764_inline(L_1, NULL);
+		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_000d:
+	{
+		return (bool)0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D UnityIapBackend_Expires_m52613F7ECAE5FA80900C4C45CB9B1D5965A3DDA0 (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* ___0_s, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_0 = ___0_s;
+		if (!L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_1 = ___0_s;
+		NullCheck(L_1);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_2;
+		L_2 = SubscriptionInfo_GetExpireDate_m357D46BFE6E0A0A0AB3B43FD55EFD992C8902B05_inline(L_1, NULL);
+		V_0 = L_2;
+		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_3;
+		L_3 = DateTime_ToUniversalTime_m52CA1EAD0BE0A357BCACC38747ECA4A8810155A9((&V_0), NULL);
+		return L_3;
+	}
+
+IL_0012:
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D));
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_4 = V_0;
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend__ctor_mB04326864243B2EEFF2AF5BF9E1479C0671E2F75 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_U3CConnectU3Eb__5_5_mA414F75D77C3A05525621CB620B7DA6B84530D51 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, PurchasesFetchFailureDescription_t63013CCCB919EEC32CC959B46190D43C08CA293C* ___0_f, const RuntimeMethod* method) 
+{
+	{
+		PurchasesFetchFailureDescription_t63013CCCB919EEC32CC959B46190D43C08CA293C* L_0 = ___0_f;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = PurchasesFetchFailureDescription_get_Message_m04921547F0CE5D6865561C6F75F41F8FCD93285B_inline(L_0, NULL);
+		UnityIapBackend_EndRestore_m470D6FF43B115E0AA1E75C85E0EDCF6694575174(__this, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_U3CConnectU3Eb__5_6_mED197AD5217556727AFEBF68845034A59DE2C19C (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, String_t* ___0__, const RuntimeMethod* method) 
+{
+	{
+		StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_0 = __this->___store;
+		NullCheck(L_0);
+		StoreController_FetchPurchases_m5DD5ED06C68FA046DD018A4CB9C5EAFAC8E7E89D(L_0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityIapBackend_U3CRestoreU3Eb__12_0_mFE0DB4CC0045EC6C41E7DAD47002CA3C0253D8D9 (UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* __this, bool ___0_ok, String_t* ___1_err, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCC0911CE426D877B78A0A610B8CDB434671A83F);
+		s_Il2CppMethodInitialized = true;
+	}
+	UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* G_B4_0 = NULL;
+	UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* G_B3_0 = NULL;
+	String_t* G_B5_0 = NULL;
+	UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* G_B5_1 = NULL;
+	{
+		bool L_0 = ___0_ok;
+		if (!L_0)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_1 = __this->___store;
+		NullCheck(L_1);
+		StoreController_FetchPurchases_m5DD5ED06C68FA046DD018A4CB9C5EAFAC8E7E89D(L_1, NULL);
+		return;
+	}
+
+IL_000f:
+	{
+		String_t* L_2 = ___1_err;
+		bool L_3;
+		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
+		if (L_3)
+		{
+			G_B4_0 = __this;
+			goto IL_001b;
+		}
+		G_B3_0 = __this;
+	}
+	{
+		String_t* L_4 = ___1_err;
+		G_B5_0 = L_4;
+		G_B5_1 = G_B3_0;
+		goto IL_0020;
+	}
+
+IL_001b:
+	{
+		G_B5_0 = _stringLiteralBCC0911CE426D877B78A0A610B8CDB434671A83F;
+		G_B5_1 = G_B4_0;
+	}
+
+IL_0020:
+	{
+		NullCheck(G_B5_1);
+		UnityIapBackend_EndRestore_m470D6FF43B115E0AA1E75C85E0EDCF6694575174(G_B5_1, G_B5_0, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Intro__ctor_mC88E8B5029CF10792A7759722F1EC38442691CAD (Intro_t72CDF3A749CB8BCFA9C5904A154D23749D9CA117* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		__this->___isEligibleForIntroOffer = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___isEligibleForIntroOffer), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		__this->___introductoryPrice = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___introductoryPrice), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		__this->___numberOfUnits = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___numberOfUnits), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mBF1EA7B1E6808FF6B59CBAB47D40EF97E10565FB (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_0 = (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7*)il2cpp_codegen_object_new(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var);
+		U3CU3Ec__ctor_mDE3149E7311EBC758950E1905B60A44C7A476792(L_0, NULL);
+		((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mDE3149E7311EBC758950E1905B60A44C7A476792 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CConnectU3Eb__5_0_m7A4D662D9A3BB32C294705F04A1A1F7A10E6F0C2 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, StoreConnectionFailureDescription_t6A3E0D46B5D9DF5E2929B1FA36C4CB366E63CF8A* ___0_d, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5B52714C530B7F06A491E0453548C103378B3C0C);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	String_t* G_B3_0 = NULL;
+	String_t* G_B5_0 = NULL;
+	String_t* G_B4_0 = NULL;
+	{
+		StoreConnectionFailureDescription_t6A3E0D46B5D9DF5E2929B1FA36C4CB366E63CF8A* L_0 = ___0_d;
+		if (L_0)
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		G_B3_0 = ((String_t*)(NULL));
+		goto IL_000c;
+	}
+
+IL_0006:
+	{
+		StoreConnectionFailureDescription_t6A3E0D46B5D9DF5E2929B1FA36C4CB366E63CF8A* L_1 = ___0_d;
+		NullCheck(L_1);
+		String_t* L_2 = L_1->___message;
+		G_B3_0 = L_2;
+	}
+
+IL_000c:
+	{
+		String_t* L_3 = G_B3_0;
+		if (L_3)
+		{
+			G_B5_0 = L_3;
+			goto IL_0015;
+		}
+		G_B4_0 = L_3;
+	}
+	{
+		G_B5_0 = _stringLiteral5B52714C530B7F06A491E0453548C103378B3C0C;
+	}
+
+IL_0015:
+	{
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnConnectFailed_m599D432297A4604636274173D876FAFF37BE287F(G_B5_0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CConnectU3Eb__5_1_m7AAE770F5895BCF70AAE97AB40A24934DA152714 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, ProductFetchFailed_t264E61FA1462AB7154ECB0A1D68494FE2DC92C8A* ___0_f, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	{
+		ProductFetchFailed_t264E61FA1462AB7154ECB0A1D68494FE2DC92C8A* L_0 = ___0_f;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = ProductFetchFailed_get_FailureReason_m7C5894879E36C1F6ABE644DD87B39B3468E3ACC6_inline(L_0, NULL);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnConnectFailed_m599D432297A4604636274173D876FAFF37BE287F(L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CConnectU3Eb__5_2_m158DFE48EE1C1CD00EA8667FFC2B83FEA3B1CFE7 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* ___0_o, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PurchaseFailureReason_t0567DFEBCC078229A0C360E2CE3F0E6CFA8B819E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7204404F2CB128EB95C8EE4F4D6C6BED9773520F);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* L_0 = ___0_o;
+		V_0 = ((FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8*)IsInstClass((RuntimeObject*)L_0, FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8_il2cpp_TypeInfo_var));
+		FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* L_2 = V_0;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = FailedOrder_get_FailureReason_m7D2EA6813A9EFB3801495F7FBAA3E0A3146EAB56_inline(L_2, NULL);
+		V_1 = L_3;
+		Il2CppFakeBox<int32_t> L_4(PurchaseFailureReason_t0567DFEBCC078229A0C360E2CE3F0E6CFA8B819E_il2cpp_TypeInfo_var, V_1);
+		String_t* L_5;
+		L_5 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_4), NULL);
+		FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* L_6 = V_0;
+		NullCheck(L_6);
+		String_t* L_7;
+		L_7 = FailedOrder_get_Details_m541342A2CD35295A103C15595A666EC8EE56CA54_inline(L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteral7204404F2CB128EB95C8EE4F4D6C6BED9773520F, L_5, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, L_7, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_8, NULL);
+	}
+
+IL_0038:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CConnectU3Eb__5_3_m231C7E0FC569A14E4CAC9575512C8535BC0B6C0D (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, DeferredOrder_tCADDDD9E5E73B0B3679BEC0800A80F29192D7F56* ___0_o, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	{
+		DeferredOrder_tCADDDD9E5E73B0B3679BEC0800A80F29192D7F56* L_0 = ___0_o;
+		String_t* L_1;
+		L_1 = UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3(L_0, NULL);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnPending_m599C7181A30D524E4664D8973A646485D958F7B4(L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CConnectU3Eb__5_4_m40EE1D10D88752967E10D524CEA7D699C2A5F77E (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* ___0_f, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PurchaseFailureReason_t0567DFEBCC078229A0C360E2CE3F0E6CFA8B819E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	int32_t V_0 = 0;
+	{
+		FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* L_0 = ___0_f;
+		String_t* L_1;
+		L_1 = UnityIapBackend_ProductId_m74856D14D31E1BB2773EE50C903B62E5323321E3(L_0, NULL);
+		FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* L_2 = ___0_f;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = FailedOrder_get_FailureReason_m7D2EA6813A9EFB3801495F7FBAA3E0A3146EAB56_inline(L_2, NULL);
+		FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* L_4 = ___0_f;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = FailedOrder_get_FailureReason_m7D2EA6813A9EFB3801495F7FBAA3E0A3146EAB56_inline(L_4, NULL);
+		V_0 = L_5;
+		Il2CppFakeBox<int32_t> L_6(PurchaseFailureReason_t0567DFEBCC078229A0C360E2CE3F0E6CFA8B819E_il2cpp_TypeInfo_var, V_0);
+		String_t* L_7;
+		L_7 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_6), NULL);
+		CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StoreIap_OnBuyFailed_m167CC238014ACC7833DD75F69A56A08FE4DBB17C(L_1, (bool)((((int32_t)L_3) == ((int32_t)4))? 1 : 0), L_7, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* U3CU3Ec_U3CConnectU3Eb__5_7_m1FF60626A490A64B2A0F689883EB576F46E8B2D2 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	String_t* G_B1_0 = NULL;
+	int32_t G_B3_0 = 0;
+	String_t* G_B3_1 = NULL;
+	{
+		IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* L_0 = ___0_p;
+		NullCheck(L_0);
+		String_t* L_1 = L_0->___id;
+		IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* L_2 = ___0_p;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = IapProduct_get_IsSub_m53C82D2B26A183D41F795CF642CC8F47EDC55706(L_2, NULL);
+		if (L_3)
+		{
+			G_B2_0 = L_1;
+			goto IL_0011;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		G_B3_0 = 0;
+		G_B3_1 = G_B1_0;
+		goto IL_0012;
+	}
+
+IL_0011:
+	{
+		G_B3_0 = 2;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_0012:
+	{
+		ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* L_4 = (ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD*)il2cpp_codegen_object_new(ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_il2cpp_TypeInfo_var);
+		ProductDefinition__ctor_m24C573195753BC64589938BF5445D6E7D9B5C77C(L_4, G_B3_1, G_B3_0, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3COnProductsU3Eb__6_0_m528DAC3345B37C3565A98A1DA9F928157D9BE7CF (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* ___0_p, const RuntimeMethod* method) 
+{
+	{
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_0 = ___0_p;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Product_get_availableToPurchase_mAF43AA53EB74102E3B8CC5065292FD1CDA5D116B(L_0, NULL);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CProductIdU3Eb__14_0_mD02A5B06ECCA1A0DD9648859F1D00ED523494065 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, RuntimeObject* ___0_i, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_i;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var, L_0);
+		bool L_2;
+		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
+		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CSubU3Eb__15_0_m79BB7250199C6940D9AD2A9450E5601BC5DEE751 (U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* __this, RuntimeObject* ___0_i, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_i;
+		NullCheck(L_0);
+		SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* L_1;
+		L_1 = InterfaceFuncInvoker0< SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* >::Invoke(1, IPurchasedProductInfo_t4129CEEEC78BA67FB4E4088D06D3DDFE502FAE9A_il2cpp_TypeInfo_var, L_0);
+		return (bool)((!(((RuntimeObject*)(SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass6_0__ctor_m29BC8F2A7219EAE692C05A705CCA0F4E2C0A06B3 (U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* U3CU3Ec__DisplayClass6_0_U3COnProductsU3Eb__1_mF7877E6F99F01292FA279557A58E2733BB794BAA (U3CU3Ec__DisplayClass6_0_t8E48C4169E9C3105BB6D3584680ADF5BEB8049E5* __this, Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B3_0 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B3_1 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B1_0 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B1_1 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B2_0 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B2_1 = NULL;
+	int32_t G_B4_0 = 0;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B4_1 = NULL;
+	IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* G_B4_2 = NULL;
+	{
+		IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* L_0 = (IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8*)il2cpp_codegen_object_new(IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8_il2cpp_TypeInfo_var);
+		IapStoreInfo__ctor_mE6B7B8C38C64A37CFC68A087F3E4BB96FCCA06C8(L_0, NULL);
+		IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* L_1 = L_0;
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_2 = ___0_p;
+		NullCheck(L_2);
+		ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* L_3;
+		L_3 = Product_get_definition_m0B1DCF704219DD58B62DC2718C64D33DD690F92B(L_2, NULL);
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = ProductDefinition_get_id_mB6D0D1382CB55ED6D3BB44669B66B83135E50C46_inline(L_3, NULL);
+		NullCheck(L_1);
+		L_1->___id = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___id), (void*)L_4);
+		IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* L_5 = L_1;
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_6 = ___0_p;
+		NullCheck(L_6);
+		ProductMetadata_t2D6C6454A305A6790D8903169E3B136EB13417E1* L_7;
+		L_7 = Product_get_metadata_m72DA1FE5EBC2909BEDA01D4F7DDDEEF64D9E0E2E(L_6, NULL);
+		NullCheck(L_7);
+		String_t* L_8;
+		L_8 = ProductMetadata_get_localizedPriceString_mDDD4F344D0224A9F27384E0F0D735BFF49B0AA43_inline(L_7, NULL);
+		NullCheck(L_5);
+		L_5->___price = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&L_5->___price), (void*)L_8);
+		IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8* L_9 = L_5;
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_10 = __this->___intro;
+		if (!L_10)
+		{
+			G_B3_0 = L_9;
+			G_B3_1 = L_9;
+			goto IL_0052;
+		}
+		G_B1_0 = L_9;
+		G_B1_1 = L_9;
+	}
+	{
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_11 = __this->___intro;
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_12 = ___0_p;
+		NullCheck(L_12);
+		ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* L_13;
+		L_13 = Product_get_definition_m0B1DCF704219DD58B62DC2718C64D33DD690F92B(L_12, NULL);
+		NullCheck(L_13);
+		String_t* L_14;
+		L_14 = ProductDefinition_get_storeSpecificId_m67EC5C2564476BD154C8164613AB62A4DBEADEAC_inline(L_13, NULL);
+		NullCheck(L_11);
+		bool L_15;
+		L_15 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_11, L_14, (&V_0), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		if (!L_15)
+		{
+			G_B3_0 = G_B1_0;
+			G_B3_1 = G_B1_1;
+			goto IL_0052;
+		}
+		G_B2_0 = G_B1_0;
+		G_B2_1 = G_B1_1;
+	}
+	{
+		String_t* L_16 = V_0;
+		bool L_17;
+		L_17 = UnityIapBackend_TrialEligible_m1AEA4F6C6308F690C00751E50E1015FC798CC008(L_16, NULL);
+		G_B4_0 = ((int32_t)(L_17));
+		G_B4_1 = G_B2_0;
+		G_B4_2 = G_B2_1;
+		goto IL_0053;
+	}
+
+IL_0052:
+	{
+		G_B4_0 = 0;
+		G_B4_1 = G_B3_0;
+		G_B4_2 = G_B3_1;
+	}
+
+IL_0053:
+	{
+		NullCheck(G_B4_1);
+		G_B4_1->___trialEligible = (bool)G_B4_0;
+		return G_B4_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectU3Ed__5_MoveNext_mC5EA3C6BEFFA5F46199637AC8A166D0A35ECA3F4 (U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tBE5538667781E618B8E77753B19A6A0967172899_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_m0952C8E8F9422199EC58A5AE5B6209F3B83AC190_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Select_TisIapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_m81C5D3217C6DBA1E6F8CFDF58F986D4BA6CF3B37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToList_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_mB682B5BDD25822B4ED6A465FC73020798EC9C68E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAppleStoreExtendedPurchaseService_t8CA730078567075363B5DCF653348A6B685441A7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CConnectU3Eb__5_0_m7A4D662D9A3BB32C294705F04A1A1F7A10E6F0C2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CConnectU3Eb__5_1_m7AAE770F5895BCF70AAE97AB40A24934DA152714_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CConnectU3Eb__5_2_m158DFE48EE1C1CD00EA8667FFC2B83FEA3B1CFE7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CConnectU3Eb__5_3_m231C7E0FC569A14E4CAC9575512C8535BC0B6C0D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CConnectU3Eb__5_4_m40EE1D10D88752967E10D524CEA7D699C2A5F77E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CConnectU3Eb__5_7_m1FF60626A490A64B2A0F689883EB576F46E8B2D2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_OnPaid_m7421A3332CF19344D11485BA03AD5509BE2DE115_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_OnProducts_mC1BCA5A700D4DD53403D3D57995CECCD72E55A93_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_OnPurchases_mCF119B540C20C59AEDDE43797E1BEABCF1A20174_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_U3CConnectU3Eb__5_5_mA414F75D77C3A05525621CB620B7DA6B84530D51_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityIapBackend_U3CConnectU3Eb__5_6_mED197AD5217556727AFEBF68845034A59DE2C19C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit);
+	CHECKED_LOCAL(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit);
+	int32_t V_0 = 0;
+	UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* V_1 = NULL;
+	TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Exception_t* V_3 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 2> __active_exceptions;
+	Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* G_B10_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B10_1 = NULL;
+	Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* G_B9_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B9_1 = NULL;
+	Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* G_B12_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B12_1 = NULL;
+	Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* G_B11_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B11_1 = NULL;
+	Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* G_B14_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B14_1 = NULL;
+	Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* G_B13_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B13_1 = NULL;
+	Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* G_B16_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B16_1 = NULL;
+	Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* G_B15_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B15_1 = NULL;
+	Action_1_tBE5538667781E618B8E77753B19A6A0967172899* G_B18_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B18_1 = NULL;
+	Action_1_tBE5538667781E618B8E77753B19A6A0967172899* G_B17_0 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B17_1 = NULL;
+	Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* G_B25_0 = NULL;
+	RuntimeObject* G_B25_1 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B25_2 = NULL;
+	Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* G_B24_0 = NULL;
+	RuntimeObject* G_B24_1 = NULL;
+	StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* G_B24_2 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+	}
+	try
+	{
+		{
+			int32_t L_2 = V_0;
+			if (!L_2)
+			{
+				goto IL_0031_1;
+			}
+		}
+		{
+			UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_3 = V_1;
+			NullCheck(L_3);
+			bool L_4 = L_3->___connecting;
+			if (!L_4)
+			{
+				goto IL_001e_1;
+			}
+		}
+		{
+			goto IL_027b;
+		}
+
+IL_001e_1:
+		{
+			UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_5 = V_1;
+			NullCheck(L_5);
+			L_5->___connecting = (bool)1;
+			UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_6 = V_1;
+			IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* L_7 = __this->___c;
+			NullCheck(L_6);
+			L_6->___config = L_7;
+			Il2CppCodeGenWriteBarrier((void**)(&L_6->___config), (void*)L_7);
+		}
+
+IL_0031_1:
+		{
+		}
+		{
+			auto __finallyBlock = il2cpp::utils::Finally([&]
+			{
+
+FINALLY_0256_1:
+				{
+					{
+						int32_t L_8 = V_0;
+						if ((((int32_t)L_8) >= ((int32_t)0)))
+						{
+							goto IL_0261_1;
+						}
+					}
+					{
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_9 = V_1;
+						NullCheck(L_9);
+						L_9->___connecting = (bool)0;
+					}
+
+IL_0261_1:
+					{
+						return;
+					}
+				}
+			});
+			try
+			{
+				try
+				{
+					{
+						int32_t L_10 = V_0;
+						if (!L_10)
+						{
+							goto IL_01e3_3;
+						}
+					}
+					{
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_11 = V_1;
+						NullCheck(L_11);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_12 = L_11->___store;
+						if (L_12)
+						{
+							goto IL_01a6_3;
+						}
+					}
+					{
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_13 = V_1;
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_14;
+						L_14 = UnityIAPServices_StoreController_m1B898D9CDD2B8CEAC4D89B3999A013AD4A4D1AC8((String_t*)NULL, NULL);
+						NullCheck(L_13);
+						L_13->___store = L_14;
+						Il2CppCodeGenWriteBarrier((void**)(&L_13->___store), (void*)L_14);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_15 = V_1;
+						NullCheck(L_15);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_16 = L_15->___store;
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* L_17 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_0;
+						Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* L_18 = L_17;
+						if (L_18)
+						{
+							G_B10_0 = L_18;
+							G_B10_1 = L_16;
+							goto IL_0074_3;
+						}
+						G_B9_0 = L_18;
+						G_B9_1 = L_16;
+					}
+					{
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_19 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+						Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* L_20 = (Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA*)il2cpp_codegen_object_new(Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA_il2cpp_TypeInfo_var);
+						Action_1__ctor_m6F8AE2DAFD82DF0FF8A2E8C020A0BBF4A2B016D2(L_20, L_19, (intptr_t)((void*)U3CU3Ec_U3CConnectU3Eb__5_0_m7A4D662D9A3BB32C294705F04A1A1F7A10E6F0C2_RuntimeMethod_var), NULL);
+						Action_1_tFD88975BD6B1B2955C829BCBC3D814BBD115F1BA* L_21 = L_20;
+						((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_0 = L_21;
+						Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_0), (void*)L_21);
+						G_B10_0 = L_21;
+						G_B10_1 = G_B9_1;
+					}
+
+IL_0074_3:
+					{
+						NullCheck(G_B10_1);
+						StoreController_add_OnStoreDisconnected_mCE1BA367E11D08175E707D322422B4B2D650EE8C(G_B10_1, G_B10_0, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_22 = V_1;
+						NullCheck(L_22);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_23 = L_22->___store;
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_24 = V_1;
+						Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74* L_25 = (Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74*)il2cpp_codegen_object_new(Action_1_t39A998EC27FE5D8CEAC2D6D914EFB0C5A8263A74_il2cpp_TypeInfo_var);
+						Action_1__ctor_m39797D74AE0B624E4D079ACE161466CD9271043B(L_25, L_24, (intptr_t)((void*)UnityIapBackend_OnProducts_mC1BCA5A700D4DD53403D3D57995CECCD72E55A93_RuntimeMethod_var), NULL);
+						NullCheck(L_23);
+						StoreController_add_OnProductsFetched_mCDE457EDF143E375E7823A5C47258CAB34D602FE(L_23, L_25, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_26 = V_1;
+						NullCheck(L_26);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_27 = L_26->___store;
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* L_28 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_1;
+						Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* L_29 = L_28;
+						if (L_29)
+						{
+							G_B12_0 = L_29;
+							G_B12_1 = L_27;
+							goto IL_00b5_3;
+						}
+						G_B11_0 = L_29;
+						G_B11_1 = L_27;
+					}
+					{
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_30 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+						Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* L_31 = (Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2*)il2cpp_codegen_object_new(Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2_il2cpp_TypeInfo_var);
+						Action_1__ctor_m2C53B0DF93BCE72C2B0C14879613622B35F03920(L_31, L_30, (intptr_t)((void*)U3CU3Ec_U3CConnectU3Eb__5_1_m7AAE770F5895BCF70AAE97AB40A24934DA152714_RuntimeMethod_var), NULL);
+						Action_1_t72FA39D13EDBA01E6406940383843C97282A3EC2* L_32 = L_31;
+						((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_1 = L_32;
+						Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_1), (void*)L_32);
+						G_B12_0 = L_32;
+						G_B12_1 = G_B11_1;
+					}
+
+IL_00b5_3:
+					{
+						NullCheck(G_B12_1);
+						StoreController_add_OnProductsFetchFailed_m771CF66A048FAB2491B169D2013533B83E139738(G_B12_1, G_B12_0, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_33 = V_1;
+						NullCheck(L_33);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_34 = L_33->___store;
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_35 = V_1;
+						Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1* L_36 = (Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1*)il2cpp_codegen_object_new(Action_1_t6A830418A2909DBA1CAE3BCDE612FCC834617FB1_il2cpp_TypeInfo_var);
+						Action_1__ctor_m76CCB8637763DCFB93671E9494678CA4AAB0380A(L_36, L_35, (intptr_t)((void*)UnityIapBackend_OnPaid_m7421A3332CF19344D11485BA03AD5509BE2DE115_RuntimeMethod_var), NULL);
+						NullCheck(L_34);
+						StoreController_add_OnPurchasePending_mA2D5219A0AE25A31C1E0EEBF51097D38231EB3A2(L_34, L_36, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_37 = V_1;
+						NullCheck(L_37);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_38 = L_37->___store;
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* L_39 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_2;
+						Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* L_40 = L_39;
+						if (L_40)
+						{
+							G_B14_0 = L_40;
+							G_B14_1 = L_38;
+							goto IL_00f6_3;
+						}
+						G_B13_0 = L_40;
+						G_B13_1 = L_38;
+					}
+					{
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_41 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+						Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* L_42 = (Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4*)il2cpp_codegen_object_new(Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4_il2cpp_TypeInfo_var);
+						Action_1__ctor_m233586A47A6812F18137D840FEDC672C8CF63D4A(L_42, L_41, (intptr_t)((void*)U3CU3Ec_U3CConnectU3Eb__5_2_m158DFE48EE1C1CD00EA8667FFC2B83FEA3B1CFE7_RuntimeMethod_var), NULL);
+						Action_1_t78AC65A76DD59B1A53FE258B0BD54C51E83402C4* L_43 = L_42;
+						((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_2 = L_43;
+						Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_2), (void*)L_43);
+						G_B14_0 = L_43;
+						G_B14_1 = G_B13_1;
+					}
+
+IL_00f6_3:
+					{
+						NullCheck(G_B14_1);
+						StoreController_add_OnPurchaseConfirmed_mFCB7918778D1599FC78FF0775226DB050CC00A89(G_B14_1, G_B14_0, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_44 = V_1;
+						NullCheck(L_44);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_45 = L_44->___store;
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* L_46 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_3;
+						Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* L_47 = L_46;
+						if (L_47)
+						{
+							G_B16_0 = L_47;
+							G_B16_1 = L_45;
+							goto IL_0120_3;
+						}
+						G_B15_0 = L_47;
+						G_B15_1 = L_45;
+					}
+					{
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_48 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+						Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* L_49 = (Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3*)il2cpp_codegen_object_new(Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3_il2cpp_TypeInfo_var);
+						Action_1__ctor_m116F4B20A88BABFD81A52D54401F3B5CE01CFA6A(L_49, L_48, (intptr_t)((void*)U3CU3Ec_U3CConnectU3Eb__5_3_m231C7E0FC569A14E4CAC9575512C8535BC0B6C0D_RuntimeMethod_var), NULL);
+						Action_1_t74AA9BF64892A77C3EE3E0698DE24564689089B3* L_50 = L_49;
+						((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_3 = L_50;
+						Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_3), (void*)L_50);
+						G_B16_0 = L_50;
+						G_B16_1 = G_B15_1;
+					}
+
+IL_0120_3:
+					{
+						NullCheck(G_B16_1);
+						StoreController_add_OnPurchaseDeferred_m5797E66268D7DFD3D45857CF3F05625B2AEA0270(G_B16_1, G_B16_0, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_51 = V_1;
+						NullCheck(L_51);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_52 = L_51->___store;
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						Action_1_tBE5538667781E618B8E77753B19A6A0967172899* L_53 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_4;
+						Action_1_tBE5538667781E618B8E77753B19A6A0967172899* L_54 = L_53;
+						if (L_54)
+						{
+							G_B18_0 = L_54;
+							G_B18_1 = L_52;
+							goto IL_014a_3;
+						}
+						G_B17_0 = L_54;
+						G_B17_1 = L_52;
+					}
+					{
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_55 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+						Action_1_tBE5538667781E618B8E77753B19A6A0967172899* L_56 = (Action_1_tBE5538667781E618B8E77753B19A6A0967172899*)il2cpp_codegen_object_new(Action_1_tBE5538667781E618B8E77753B19A6A0967172899_il2cpp_TypeInfo_var);
+						Action_1__ctor_m0D41628397CD7619440678D544D8F2C8F65F74EA(L_56, L_55, (intptr_t)((void*)U3CU3Ec_U3CConnectU3Eb__5_4_m40EE1D10D88752967E10D524CEA7D699C2A5F77E_RuntimeMethod_var), NULL);
+						Action_1_tBE5538667781E618B8E77753B19A6A0967172899* L_57 = L_56;
+						((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_4 = L_57;
+						Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_4), (void*)L_57);
+						G_B18_0 = L_57;
+						G_B18_1 = G_B17_1;
+					}
+
+IL_014a_3:
+					{
+						NullCheck(G_B18_1);
+						StoreController_add_OnPurchaseFailed_m4BAB516CBD9EF62FB49F4B667C20E0068E49A5C9(G_B18_1, G_B18_0, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_58 = V_1;
+						NullCheck(L_58);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_59 = L_58->___store;
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_60 = V_1;
+						Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172* L_61 = (Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172*)il2cpp_codegen_object_new(Action_1_t7C54CFA15F75FC02C04AE25BFE75BE14EEB72172_il2cpp_TypeInfo_var);
+						Action_1__ctor_m4239898D521F8FF9D97F39D721A5F9BABEDCC767(L_61, L_60, (intptr_t)((void*)UnityIapBackend_OnPurchases_mCF119B540C20C59AEDDE43797E1BEABCF1A20174_RuntimeMethod_var), NULL);
+						NullCheck(L_59);
+						StoreController_add_OnPurchasesFetched_mADAE6A39EA8FD65DD690E7F0131F46FFDFE6B401(L_59, L_61, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_62 = V_1;
+						NullCheck(L_62);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_63 = L_62->___store;
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_64 = V_1;
+						Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56* L_65 = (Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56*)il2cpp_codegen_object_new(Action_1_tC53E1F0E64BDEA92F20DD7ECA7A981032CB36D56_il2cpp_TypeInfo_var);
+						Action_1__ctor_m926C9B45EBFE883F1F6068A0B7553F431CF582C3(L_65, L_64, (intptr_t)((void*)UnityIapBackend_U3CConnectU3Eb__5_5_mA414F75D77C3A05525621CB620B7DA6B84530D51_RuntimeMethod_var), NULL);
+						NullCheck(L_63);
+						StoreController_add_OnPurchasesFetchFailed_mFBBD1952533189C48C32FC33E0DA4FEB32F3E077(L_63, L_65, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_66 = V_1;
+						NullCheck(L_66);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_67 = L_66->___store;
+						NullCheck(L_67);
+						RuntimeObject* L_68;
+						L_68 = StoreController_get_AppleStoreExtendedPurchaseService_mF592E28C260BCE274240A069AA2830E13EC67145(L_67, NULL);
+						if (!L_68)
+						{
+							goto IL_01a6_3;
+						}
+					}
+					{
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_69 = V_1;
+						NullCheck(L_69);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_70 = L_69->___store;
+						NullCheck(L_70);
+						RuntimeObject* L_71;
+						L_71 = StoreController_get_AppleStoreExtendedPurchaseService_mF592E28C260BCE274240A069AA2830E13EC67145(L_70, NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_72 = V_1;
+						Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_73 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+						Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_73, L_72, (intptr_t)((void*)UnityIapBackend_U3CConnectU3Eb__5_6_mED197AD5217556727AFEBF68845034A59DE2C19C_RuntimeMethod_var), NULL);
+						NullCheck(L_71);
+						InterfaceActionInvoker1< Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* >::Invoke(1, IAppleStoreExtendedPurchaseService_t8CA730078567075363B5DCF653348A6B685441A7_il2cpp_TypeInfo_var, L_71, L_73);
+					}
+
+IL_01a6_3:
+					{
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_74 = V_1;
+						NullCheck(L_74);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_75 = L_74->___store;
+						NullCheck(L_75);
+						Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_76;
+						L_76 = StoreController_Connect_m2DF0BF222FE2BEE937D193929F9BDE9B34623214(L_75, NULL);
+						NullCheck(L_76);
+						TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 L_77;
+						L_77 = Task_GetAwaiter_m08B368EAC939DD35D0AC428180822255A442CA29(L_76, NULL);
+						V_2 = L_77;
+						bool L_78;
+						L_78 = TaskAwaiter_get_IsCompleted_mC236D276FBE3A271B56EE13FCAF2C96E48453ED8((&V_2), NULL);
+						if (L_78)
+						{
+							goto IL_01ff_3;
+						}
+					}
+					{
+						V_0 = 0;
+						__this->___U3CU3E1__state = 0;
+						TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 L_79 = V_2;
+						__this->___U3CU3Eu__1 = L_79;
+						Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__1))->___m_task), (void*)NULL);
+						AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_80 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+						AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_m0952C8E8F9422199EC58A5AE5B6209F3B83AC190(L_80, (&V_2), __this, AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833_TisU3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C_m0952C8E8F9422199EC58A5AE5B6209F3B83AC190_RuntimeMethod_var);
+						goto IL_028e;
+					}
+
+IL_01e3_3:
+					{
+						TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833 L_81 = __this->___U3CU3Eu__1;
+						V_2 = L_81;
+						TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833* L_82 = (TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833*)(&__this->___U3CU3Eu__1);
+						il2cpp_codegen_initobj(L_82, sizeof(TaskAwaiter_t9B661AC8C2EFA6BAB94C77BB24A5DDA82D61F833));
+						V_0 = (-1);
+						__this->___U3CU3E1__state = (-1);
+					}
+
+IL_01ff_3:
+					{
+						TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_83 = V_1;
+						NullCheck(L_83);
+						StoreController_tD13E0FA020164BAAD050B54E3E0A119291509029* L_84 = L_83->___store;
+						UnityIapBackend_t2868CE6F6B097C8D6C7852FB486E69A92C5DF194* L_85 = V_1;
+						NullCheck(L_85);
+						IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* L_86 = L_85->___config;
+						NullCheck(L_86);
+						RuntimeObject* L_87;
+						L_87 = IapConfig_get_All_m0D08BAFEAB2CA8FF3B93B7498F6CC8D7BAFFBA23(L_86, NULL);
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* L_88 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_7;
+						Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* L_89 = L_88;
+						if (L_89)
+						{
+							G_B25_0 = L_89;
+							G_B25_1 = L_87;
+							G_B25_2 = L_84;
+							goto IL_0236_3;
+						}
+						G_B24_0 = L_89;
+						G_B24_1 = L_87;
+						G_B24_2 = L_84;
+					}
+					{
+						CHECKED_LOCAL_INIT(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticInit,(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+						U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7* L_90 = ((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9;
+						Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* L_91 = (Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3*)il2cpp_codegen_object_new(Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3_il2cpp_TypeInfo_var);
+						Func_2__ctor_m9CD8BBDBFFCAC1BC1F907D8D193672127A23106C(L_91, L_90, (intptr_t)((void*)U3CU3Ec_U3CConnectU3Eb__5_7_m1FF60626A490A64B2A0F689883EB576F46E8B2D2_RuntimeMethod_var), NULL);
+						Func_2_t126C26FA95FB78FE9850245CB23FCEA55F513AE3* L_92 = L_91;
+						((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_7 = L_92;
+						Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t613D2AF4BB30F0B0D56913F2DEFE7B0A8EB31AC7_il2cpp_TypeInfo_var))->___U3CU3E9__5_7), (void*)L_92);
+						G_B25_0 = L_92;
+						G_B25_1 = G_B24_1;
+						G_B25_2 = G_B24_2;
+					}
+
+IL_0236_3:
+					{
+						RuntimeObject* L_93;
+						L_93 = Enumerable_Select_TisIapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_m81C5D3217C6DBA1E6F8CFDF58F986D4BA6CF3B37(G_B25_1, G_B25_0, Enumerable_Select_TisIapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_m81C5D3217C6DBA1E6F8CFDF58F986D4BA6CF3B37_RuntimeMethod_var);
+						List_1_t9E641B4FFC528D06A05DB8AD9BA033A49206004D* L_94;
+						L_94 = Enumerable_ToList_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_mB682B5BDD25822B4ED6A465FC73020798EC9C68E(L_93, Enumerable_ToList_TisProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD_mB682B5BDD25822B4ED6A465FC73020798EC9C68E_RuntimeMethod_var);
+						NullCheck(G_B25_2);
+						StoreController_FetchProducts_mB048CE4ECF9EBB8E3932599220BDC5BE0D27E7D6(G_B25_2, L_94, (RuntimeObject*)NULL, NULL);
+						goto IL_0254_2;
+					}
+				}
+				catch(Il2CppExceptionWrapper& e)
+				{
+					if(il2cpp_codegen_class_is_assignable_from (Exception_t_il2cpp_TypeInfo_var, il2cpp_codegen_object_class(e.ex)))
+					{
+						IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+						goto CATCH_0248_2;
+					}
+					throw e;
+				}
+
+CATCH_0248_2:
+				{
+					Exception_t* L_95 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					NullCheck(L_95);
+					String_t* L_96;
+					L_96 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_95);
+					CHECKED_LOCAL_INIT(StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StoreIap_t6D5515793AE57E63CF908F44860313BFAF1C3690_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
+					StoreIap_OnConnectFailed_m599D432297A4604636274173D876FAFF37BE287F(L_96, NULL);
+					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+					goto IL_0254_2;
+				}
+
+IL_0254_2:
+				{
+					goto IL_0262_1;
+				}
+			}
+			catch(Il2CppNativeThreadAbortException&)
+			{
+				__finallyBlock.SetNativeThreadAbortOccurred();
+			}
+			catch(Il2CppExceptionWrapper& e)
+			{
+				__finallyBlock.StoreException(e.ex);
+			}
+		}
+
+IL_0262_1:
+		{
+			goto IL_027b;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (Exception_t_il2cpp_TypeInfo_var, il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0264;
+		}
+		throw e;
+	}
+
+CATCH_0264:
+	{
+		Exception_t* L_97 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_3 = L_97;
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_98 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+		Exception_t* L_99 = V_3;
+		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_98, L_99, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_028e;
+	}
+
+IL_027b:
+	{
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_100 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_100, NULL);
+	}
+
+IL_028e:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CConnectU3Ed__5_MoveNext_mC5EA3C6BEFFA5F46199637AC8A166D0A35ECA3F4_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C>(__this);
+	U3CConnectU3Ed__5_MoveNext_mC5EA3C6BEFFA5F46199637AC8A166D0A35ECA3F4(_thisAdjusted, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectU3Ed__5_SetStateMachine_mCA1ABA360125DEFB19F62858E9D9175EF7CCA1EB (U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
+{
+	{
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+		RuntimeObject* L_1 = ___0_stateMachine;
+		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CConnectU3Ed__5_SetStateMachine_mCA1ABA360125DEFB19F62858E9D9175EF7CCA1EB_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CConnectU3Ed__5_t0E6A6C4B3757BCF18807B8BB8747FD020192E55C>(__this);
+	U3CConnectU3Ed__5_SetStateMachine_mCA1ABA360125DEFB19F62858E9D9175EF7CCA1EB(_thisAdjusted, ___0_stateMachine, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Order_get_Info_m00C5CEF797606F36178D40872C6D15342AF5DAFF_inline (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CInfoU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Orders_get_ConfirmedOrders_m6AC2201ADFC36C8C998BB09BEDFA88042D6D0E8C_inline (Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CConfirmedOrdersU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Orders_get_PendingOrders_mBD8E533D15ED5A6C9CE3DA5EF3163CF35570CE78_inline (Orders_t778D9CF9B6976B1EFBA7C087493FC1D4641326C1* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CPendingOrdersU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Order_get_CartOrdered_m134E21BEDE41F469365E67B54F1132986016525A_inline (Order_tD1825298A09BBF359EC2F7B272C72E11C0508A4F* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CCartOrderedU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* CartItem_get_Product_m1CEE0F7667AB0B7C4454FC03F60C44890FFEF9F9_inline (CartItem_t2AD57E121E5F61C1B5A69160E39D32C1E126C42F* __this, const RuntimeMethod* method) 
+{
+	{
+		Product_tD279BF775D345330FEE8405D2F53EC5D6B971C76* L_0 = __this->___U3CProductU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductDefinition_get_id_mB6D0D1382CB55ED6D3BB44669B66B83135E50C46_inline (ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SubscriptionInfo_IsFreeTrial_m126317CEB8F3FF527806E1F988DEC1A9821B3764_inline (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___m_IsFreeTrial;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D SubscriptionInfo_GetExpireDate_m357D46BFE6E0A0A0AB3B43FD55EFD992C8902B05_inline (SubscriptionInfo_tBBC3E8F5C9B34C4C3AA2253CC51AC64029C7FC75* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___m_SubscriptionExpireDate;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* PurchasesFetchFailureDescription_get_Message_m04921547F0CE5D6865561C6F75F41F8FCD93285B_inline (PurchasesFetchFailureDescription_t63013CCCB919EEC32CC959B46190D43C08CA293C* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___message;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductFetchFailed_get_FailureReason_m7C5894879E36C1F6ABE644DD87B39B3468E3ACC6_inline (ProductFetchFailed_t264E61FA1462AB7154ECB0A1D68494FE2DC92C8A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CFailureReasonU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t FailedOrder_get_FailureReason_m7D2EA6813A9EFB3801495F7FBAA3E0A3146EAB56_inline (FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___m_FailureReason;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* FailedOrder_get_Details_m541342A2CD35295A103C15595A666EC8EE56CA54_inline (FailedOrder_t4FF159EDE64FC2EAFB4439A3AEC7F46B62F55BD8* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___m_Details;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductMetadata_get_localizedPriceString_mDDD4F344D0224A9F27384E0F0D735BFF49B0AA43_inline (ProductMetadata_t2D6C6454A305A6790D8903169E3B136EB13417E1* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3ClocalizedPriceStringU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ProductDefinition_get_storeSpecificId_m67EC5C2564476BD154C8164613AB62A4DBEADEAC_inline (ProductDefinition_tB486F56477C49E81BA6704C2DD31F373CDCCC1BD* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CstoreSpecificIdU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = V_0;
+		int32_t L_8 = V_1;
+		Il2CppSharedGenericObject* L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Il2CppSharedGenericObject*)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		Il2CppSharedGenericObject* L_10 = ___0_item;
+		List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}

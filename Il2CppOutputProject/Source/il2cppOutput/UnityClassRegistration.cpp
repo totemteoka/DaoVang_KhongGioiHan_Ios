@@ -3,20 +3,20 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_Scripting();
 	RegisterModule_Scripting();
 
-	void RegisterModule_Mathematics();
-	RegisterModule_Mathematics();
-
-	void RegisterModule_Core();
-	RegisterModule_Core();
-
-	void RegisterModule_Animation();
-	RegisterModule_Animation();
+	void RegisterModule_AndroidJNI();
+	RegisterModule_AndroidJNI();
 
 	void RegisterModule_Audio();
 	RegisterModule_Audio();
 
 	void RegisterModule_Burst();
 	RegisterModule_Burst();
+
+	void RegisterModule_JSONSerialize();
+	RegisterModule_JSONSerialize();
+
+	void RegisterModule_ContentLoad();
+	RegisterModule_ContentLoad();
 
 	void RegisterModule_GameCenter();
 	RegisterModule_GameCenter();
@@ -30,6 +30,9 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_IMGUI();
 	RegisterModule_IMGUI();
 
+	void RegisterModule_Identifiers();
+	RegisterModule_Identifiers();
+
 	void RegisterModule_ImageConversion();
 	RegisterModule_ImageConversion();
 
@@ -42,26 +45,29 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_InputForUI();
 	RegisterModule_InputForUI();
 
-	void RegisterModule_JSONSerialize();
-	RegisterModule_JSONSerialize();
+	void RegisterModule_Mathematics();
+	RegisterModule_Mathematics();
 
-	void RegisterModule_ContentLoad();
-	RegisterModule_ContentLoad();
+	void RegisterModule_Animation();
+	RegisterModule_Animation();
 
 	void RegisterModule_ManagedKernel();
 	RegisterModule_ManagedKernel();
 
+	void RegisterModule_Core();
+	RegisterModule_Core();
+
 	void RegisterModule_Physics();
 	RegisterModule_Physics();
-
-	void RegisterModule_PhysicsCore2D();
-	RegisterModule_PhysicsCore2D();
 
 	void RegisterModule_Physics2D();
 	RegisterModule_Physics2D();
 
 	void RegisterModule_PhysicsBackendPhysX();
 	RegisterModule_PhysicsBackendPhysX();
+
+	void RegisterModule_PhysicsCore2D();
+	RegisterModule_PhysicsCore2D();
 
 	void RegisterModule_Properties();
 	RegisterModule_Properties();
@@ -71,6 +77,9 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 
 	void RegisterModule_ScreenCapture();
 	RegisterModule_ScreenCapture();
+
+	void RegisterModule_TLS();
+	RegisterModule_TLS();
 
 	void RegisterModule_TextRendering();
 	RegisterModule_TextRendering();
@@ -89,6 +98,12 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 
 	void RegisterModule_UIElements();
 	RegisterModule_UIElements();
+
+	void RegisterModule_UnityConsent();
+	RegisterModule_UnityConsent();
+
+	void RegisterModule_UnityWebRequest();
+	RegisterModule_UnityWebRequest();
 
 	void RegisterModule_VFX();
 	RegisterModule_VFX();

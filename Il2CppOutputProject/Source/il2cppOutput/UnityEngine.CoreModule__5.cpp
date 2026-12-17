@@ -12015,7 +12015,7 @@ IL_000d:
 	{
 		NullCheck(G_B2_0);
 		String_t* L_2;
-		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(26, G_B2_0);
+		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(28, G_B2_0);
 		G_B3_0 = L_2;
 	}
 

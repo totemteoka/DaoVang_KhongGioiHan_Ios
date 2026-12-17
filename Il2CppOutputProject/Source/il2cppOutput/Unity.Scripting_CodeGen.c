@@ -12,6 +12,7 @@ extern void NullableAttribute__ctor_mCAEE826162BE2B76BEB259C48EB5DBBE0AF3F7DD (v
 extern void NullableAttribute__ctor_mB6DF9FFD21C5498B646D4C450D565BAA0E753DC5 (void);
 extern void NullableContextAttribute__ctor_m187CB36A0C0F734D3023FE788BFE33268F617B88 (void);
 extern void RefSafetyRulesAttribute__ctor_m5C8710D6D44309F2060E667053F6CB773F433458 (void);
+extern void AlwaysLinkAssemblyAttribute__ctor_m5B6BF3F584C892852C1363A9835CE56A6D866D81 (void);
 extern void RequiredMemberAttribute__ctor_m3A05DA0A259684F29C2A0804656442D90EF59076 (void);
 extern void RequiredByAssemblyAttribute__ctor_m232D67D03A72F2D4F0E7532A2577127576151679 (void);
 extern void Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212 (void);
@@ -203,13 +204,14 @@ extern void UDMScope__cctor_m714E3FC8314B5730D1364DC6A189C7F5FD581F4B (void);
 extern void ClassAutoCleanup__ctor_mDAC274304986161DAF8DA228819C071C4B91CA04 (void);
 extern void ClassAutoCleanup__ctor_m771752F7D12ADE7D5C4ED0DE8B8D095E2BC3107C (void);
 extern void LifecycleMethodRegistration_Register_mBB010D57CE5CE9C837B35F645C980574B54BA72D (void);
-static Il2CppMethodPointer s_methodPointers[235] = 
+static Il2CppMethodPointer s_methodPointers[236] = 
 {
 	EmbeddedAttribute__ctor_mB5CD0271BC9DF27C65AA7104B9E9932972C83CF5,
 	NullableAttribute__ctor_mCAEE826162BE2B76BEB259C48EB5DBBE0AF3F7DD,
 	NullableAttribute__ctor_mB6DF9FFD21C5498B646D4C450D565BAA0E753DC5,
 	NullableContextAttribute__ctor_m187CB36A0C0F734D3023FE788BFE33268F617B88,
 	RefSafetyRulesAttribute__ctor_m5C8710D6D44309F2060E667053F6CB773F433458,
+	AlwaysLinkAssemblyAttribute__ctor_m5B6BF3F584C892852C1363A9835CE56A6D866D81,
 	RequiredMemberAttribute__ctor_m3A05DA0A259684F29C2A0804656442D90EF59076,
 	RequiredByAssemblyAttribute__ctor_m232D67D03A72F2D4F0E7532A2577127576151679,
 	Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212,
@@ -447,16 +449,16 @@ extern void LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B2F2EBBB3_A
 extern void LifecycleScopeKey_GetHashCode_mFF0E00A6E201E85BAE8E7D68D9F28FF33314BF73_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[4] = 
 {
-	{ 0x0600001A, ProfilerAuto_Dispose_m3102796C20DC401E261DD3C958A5FB7E90184386_AdjustorThunk },
-	{ 0x060000B5, LifecycleScopeKey_Equals_m02D396AA14909EBE1B457C01CD427DFF58E5EAD2_AdjustorThunk },
-	{ 0x060000B6, LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B2F2EBBB3_AdjustorThunk },
-	{ 0x060000B7, LifecycleScopeKey_GetHashCode_mFF0E00A6E201E85BAE8E7D68D9F28FF33314BF73_AdjustorThunk },
+	{ 0x0600001B, ProfilerAuto_Dispose_m3102796C20DC401E261DD3C958A5FB7E90184386_AdjustorThunk },
+	{ 0x060000B6, LifecycleScopeKey_Equals_m02D396AA14909EBE1B457C01CD427DFF58E5EAD2_AdjustorThunk },
+	{ 0x060000B7, LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B2F2EBBB3_AdjustorThunk },
+	{ 0x060000B8, LifecycleScopeKey_GetHashCode_mFF0E00A6E201E85BAE8E7D68D9F28FF33314BF73_AdjustorThunk },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_Scripting_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_Scripting_CodeGenModule = 
 {
 	"Unity.Scripting.dll",
-	235,
+	236,
 	s_methodPointers,
 	4,
 	s_adjustorThunks,

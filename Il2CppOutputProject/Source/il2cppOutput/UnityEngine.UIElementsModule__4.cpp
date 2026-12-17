@@ -4756,6 +4756,7 @@ struct FoldoutConstants_tAF55A67A01A083F8CA1F80F78CC517023CA5C9B3_StaticFields
 };
 struct GUIUtility_tA20863F7281628086EFC61CF90CB52D20E1FD76A_StaticFields
 {
+	int32_t ___s_ControlCount;
 	int32_t ___s_SkinMode;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___s_OriginalID;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___takeCapture;
@@ -4763,6 +4764,7 @@ struct GUIUtility_tA20863F7281628086EFC61CF90CB52D20E1FD76A_StaticFields
 	Func_2_tDDBE08B46BEFDD869DE0B97D023CB9C89674FED6* ___endContainerGUIFromException;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___guiChanged;
 	bool ___U3CguiIsExitingU3Ek__BackingField;
+	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___s_HasCurrentWindowKeyFocusFunc;
 };
 struct NavigateFocusRing_tC9DA3D416867C8961F9AAA822CA624EB1D32F09F_StaticFields
 {
@@ -24789,7 +24791,7 @@ IL_0011:
 		Type_t* L_4 = ___0_eventType;
 		NullCheck(L_4);
 		String_t* L_5;
-		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_4);
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_4);
 		CHECKED_LOCAL_INIT(ProfilerUIToolkit_t554D11EF0464444613BAFCA0F2C2A8A6D3845B47_StaticInit,(ProfilerUIToolkit_t554D11EF0464444613BAFCA0F2C2A8A6D3845B47_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint16_t L_6;
 		L_6 = ProfilerUIToolkit_AddInternedString_m704F83C4286DD035CC1ACADB94283785E351CF7B(L_5, NULL);
@@ -25028,7 +25030,7 @@ IL_0066:
 		L_23 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_22, NULL);
 		NullCheck(L_21);
 		int32_t L_24;
-		L_24 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(31, L_21, L_23);
+		L_24 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(32, L_21, L_23);
 		V_5 = L_24;
 		int32_t L_25 = V_5;
 		int32_t L_26;
@@ -25064,7 +25066,7 @@ IL_00a0:
 		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_34 = V_6;
 		NullCheck(L_31);
 		int32_t L_35;
-		L_35 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(38, L_31, L_33, L_34);
+		L_35 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(39, L_31, L_33, L_34);
 		V_7 = L_35;
 		uint8_t* L_36;
 		L_36 = Span_1_GetPinnableReference_m55DA180AC02A047DAC0626C7B8CBC2E87626DD0C((&V_6), NULL);
@@ -27690,7 +27692,7 @@ IL_0062:
 		L_19 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_18, NULL);
 		NullCheck(L_19);
 		String_t* L_20;
-		L_20 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_19);
+		L_20 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_19);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21;
 		L_21 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_21);
@@ -27720,7 +27722,7 @@ IL_00b6:
 		L_30 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_29, NULL);
 		NullCheck(L_30);
 		String_t* L_31;
-		L_31 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_30);
+		L_31 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_30);
 		NullCheck(L_28);
 		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_31);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_32 = L_28;

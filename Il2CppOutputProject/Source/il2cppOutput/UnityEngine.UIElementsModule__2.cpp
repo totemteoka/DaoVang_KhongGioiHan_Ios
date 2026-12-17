@@ -18124,7 +18124,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* VisualElement_ToString_m7AAFC4A2F81
 		L_2 = il2cpp_codegen_object_get_type(__this);
 		NullCheck(L_2);
 		String_t* L_3;
-		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_2);
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_2);
 		NullCheck(L_1);
 		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_3);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = L_1;
@@ -27626,7 +27626,7 @@ IL_004d:
 	{
 		NullCheck(G_B2_0);
 		Type_t* L_8;
-		L_8 = VirtualFuncInvoker0< Type_t* >::Invoke(8, G_B2_0);
+		L_8 = VirtualFuncInvoker0< Type_t* >::Invoke(9, G_B2_0);
 		G_B3_0 = L_8;
 		G_B3_1 = G_B2_1;
 	}
@@ -27657,7 +27657,7 @@ IL_0052:
 			(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_16);
 			NullCheck(L_13);
 			Type_t* L_17;
-			L_17 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(120, L_13, L_15);
+			L_17 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(124, L_13, L_15);
 			NullCheck(L_17);
 			MethodInfo_t* L_18;
 			L_18 = Type_GetMethod_m66AD062187F19497DBCA900823B0C268322DC231(L_17, _stringLiteral3296F2557658DD3C0679A3DFEF946308E97E6860, NULL);
@@ -27841,12 +27841,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TypeData_get_typeName_m558CC2350257
 		L_2 = TypeData_get_type_m19385722AD487765EADAE8F2DCAF294D8251D1DB_inline(__this, NULL);
 		NullCheck(L_2);
 		bool L_3;
-		L_3 = VirtualFuncInvoker0< bool >::Invoke(40, L_2);
+		L_3 = VirtualFuncInvoker0< bool >::Invoke(42, L_2);
 		Type_t* L_4;
 		L_4 = TypeData_get_type_m19385722AD487765EADAE8F2DCAF294D8251D1DB_inline(__this, NULL);
 		NullCheck(L_4);
 		String_t* L_5;
-		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_4);
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_4);
 		__this->___m_TypeName = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TypeName), (void*)L_5);
 		if (!L_3)

@@ -6866,7 +6866,7 @@ IL_006f:
 		Type_t* L_19 = V_0;
 		NullCheck(L_18);
 		bool L_20;
-		L_20 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_18, L_19);
+		L_20 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(24, L_18, L_19);
 		if (L_20)
 		{
 			goto IL_00d4;
@@ -7383,7 +7383,7 @@ IL_0029:
 	{
 		NullCheck(G_B2_0);
 		String_t* L_6;
-		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(25, G_B2_0);
+		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(27, G_B2_0);
 		G_B3_0 = L_6;
 		G_B3_1 = G_B2_1;
 	}
@@ -9773,7 +9773,7 @@ IL_0030:
 		Type_t* L_11 = V_1;
 		NullCheck(L_10);
 		bool L_12;
-		L_12 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_10, L_11);
+		L_12 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(24, L_10, L_11);
 		return L_12;
 	}
 }
@@ -11249,7 +11249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputControl_t74F06B623518F992BF8E38656A5E085
 		L_5 = InputControlLayout_get_type_mB36B8AAE50EB013820BFB388233F4BCC6AD419B3_inline(L_4, NULL);
 		NullCheck(L_5);
 		String_t* L_6;
-		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_5);
+		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_5);
 		InputControlLayout_t46A40BE4C976BE33E85F61E63EB34323FED9831D* L_7 = ___0_layout;
 		NullCheck(L_7);
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_8;
@@ -27754,7 +27754,7 @@ CATCH_002a_1:
 					L_11 = Exception_GetType_mAD1230385BDC06119C339187CC37F22B6A79CF09(L_10, NULL);
 					NullCheck(L_11);
 					String_t* L_12;
-					L_12 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_11);
+					L_12 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_11);
 					String_t* L_13 = ___2_callbackName;
 					RuntimeObject* L_14 = ___3_context;
 					String_t* L_15;
@@ -27772,7 +27772,7 @@ IL_0052_1:
 					L_17 = Exception_GetType_mAD1230385BDC06119C339187CC37F22B6A79CF09(L_16, NULL);
 					NullCheck(L_17);
 					String_t* L_18;
-					L_18 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_17);
+					L_18 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_17);
 					String_t* L_19 = ___2_callbackName;
 					String_t* L_20;
 					L_20 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(L_18, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral29E9D8EEDD40E3ADE1579882DA345730D66B63B5)), L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral77A73EBDA78185D665A8799738A9D6885E237CAD)), NULL);

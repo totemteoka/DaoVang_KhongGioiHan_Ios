@@ -1498,7 +1498,7 @@ IL_000e:
 		L_3 = il2cpp_codegen_object_get_type(L_2);
 		NullCheck(L_3);
 		bool L_4;
-		L_4 = VirtualFuncInvoker0< bool >::Invoke(40, L_3);
+		L_4 = VirtualFuncInvoker0< bool >::Invoke(42, L_3);
 		if (!L_4)
 		{
 			goto IL_0031;
@@ -1541,7 +1541,7 @@ IL_004a:
 		MethodInfo_t* L_14 = ___1_methodInfo;
 		NullCheck(L_14);
 		bool L_15;
-		L_15 = VirtualFuncInvoker0< bool >::Invoke(25, L_14);
+		L_15 = VirtualFuncInvoker0< bool >::Invoke(28, L_14);
 		if (!L_15)
 		{
 			goto IL_0063;
@@ -1610,7 +1610,7 @@ IL_0076_1:
 				L_26 = il2cpp_codegen_object_get_type(L_25);
 				NullCheck(L_26);
 				String_t* L_27;
-				L_27 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_26);
+				L_27 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_26);
 				V_5 = L_27;
 				String_t* L_28 = V_5;
 				bool L_29;
@@ -2299,7 +2299,7 @@ IL_001d_1:
 				Type_t* L_12 = V_2;
 				NullCheck(L_12);
 				String_t* L_13;
-				L_13 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_12);
+				L_13 = VirtualFuncInvoker0< String_t* >::Invoke(28, L_12);
 				bool L_14;
 				L_14 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_13, _stringLiteralBEE03BDA1448C10795E764222E36CC6226EECA1A, NULL);
 				if (!L_14)
@@ -2332,7 +2332,7 @@ IL_005f_1:
 				Type_t* L_21 = V_2;
 				NullCheck(L_21);
 				String_t* L_22;
-				L_22 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_21);
+				L_22 = VirtualFuncInvoker0< String_t* >::Invoke(28, L_21);
 				bool L_23;
 				L_23 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_22, _stringLiteral254BFB4048DFFA4802D5BB90D1DC360FC3ACBB38, NULL);
 				if (L_23)
@@ -2344,7 +2344,7 @@ IL_005f_1:
 				Type_t* L_24 = V_2;
 				NullCheck(L_24);
 				String_t* L_25;
-				L_25 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_24);
+				L_25 = VirtualFuncInvoker0< String_t* >::Invoke(28, L_24);
 				bool L_26;
 				L_26 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_25, _stringLiteralD3F0FDAE71133B9BF16858FF004D87C3B396A932, NULL);
 				if (L_26)
@@ -2356,7 +2356,7 @@ IL_005f_1:
 				Type_t* L_27 = V_2;
 				NullCheck(L_27);
 				String_t* L_28;
-				L_28 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_27);
+				L_28 = VirtualFuncInvoker0< String_t* >::Invoke(28, L_27);
 				bool L_29;
 				L_29 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_28, _stringLiteral94EE69212742BFD239103CA73396AEE5B4021ECD, NULL);
 				if (!L_29)
@@ -9677,7 +9677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_Unity_Burst_LowLeve
 		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
 		NullCheck(L_3);
 		Assembly_t* L_4;
-		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(27, L_3);
+		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(29, L_3);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = ((U3CU3EO_t5526C8E2D4142008AC3F1997DD3A2E2623274A8B_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3EO_t5526C8E2D4142008AC3F1997DD3A2E2623274A8B_il2cpp_TypeInfo_var))->___U3C0U3E__ClearCacheBetweenCodeLoads;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = L_5;
 		if (L_6)

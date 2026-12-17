@@ -8680,7 +8680,7 @@ IL_0029:
 		PropertyInfo_t* L_10 = V_0;
 		NullCheck(L_10);
 		Type_t* L_11;
-		L_11 = VirtualFuncInvoker0< Type_t* >::Invoke(16, L_10);
+		L_11 = VirtualFuncInvoker0< Type_t* >::Invoke(18, L_10);
 		V_2 = L_11;
 		RuntimeObject* L_12 = V_1;
 		if (!L_12)
@@ -8706,7 +8706,7 @@ IL_0044:
 		Type_t* L_16 = V_2;
 		NullCheck(L_16);
 		String_t* L_17;
-		L_17 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_16);
+		L_17 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_16);
 		String_t* L_18;
 		L_18 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(L_15, _stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32, L_17, _stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D, NULL);
 		return L_18;
@@ -8733,7 +8733,7 @@ IL_005f:
 		MethodInfo_t* L_24 = V_3;
 		NullCheck(L_24);
 		Type_t* L_25;
-		L_25 = VirtualFuncInvoker0< Type_t* >::Invoke(8, L_24);
+		L_25 = VirtualFuncInvoker0< Type_t* >::Invoke(9, L_24);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_26 = { reinterpret_cast<intptr_t> (RuntimeObject_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_27;
@@ -8749,7 +8749,7 @@ IL_005f:
 		MethodInfo_t* L_29 = V_3;
 		NullCheck(L_29);
 		Type_t* L_30;
-		L_30 = VirtualFuncInvoker0< Type_t* >::Invoke(8, L_29);
+		L_30 = VirtualFuncInvoker0< Type_t* >::Invoke(9, L_29);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_31 = { reinterpret_cast<intptr_t> (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_32;
@@ -8767,7 +8767,7 @@ IL_00a7:
 		PropertyInfo_t* L_34 = V_0;
 		NullCheck(L_34);
 		Type_t* L_35;
-		L_35 = VirtualFuncInvoker0< Type_t* >::Invoke(16, L_34);
+		L_35 = VirtualFuncInvoker0< Type_t* >::Invoke(18, L_34);
 		NullCheck(L_35);
 		PropertyInfo_t* L_36;
 		L_36 = Type_GetProperty_mD183124FC8A89121E8368058B327A7750B14281D(L_35, _stringLiteralCE18B047107AA23D1AA9B2ED32D316148E02655F, NULL);
@@ -11786,7 +11786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tC623CEF2385EF9FEA8B404E06ACBA68189D82
 		Type_t* L_1 = ___0_markersType;
 		NullCheck(L_1);
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_2;
-		L_2 = VirtualFuncInvoker1< FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8*, int32_t >::Invoke(85, L_1, ((int32_t)24));
+		L_2 = VirtualFuncInvoker1< FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8*, int32_t >::Invoke(89, L_1, ((int32_t)24));
 		V_1 = L_2;
 		V_2 = 0;
 		goto IL_0054;
@@ -11803,7 +11803,7 @@ IL_0013:
 		FieldInfo_t* L_7 = V_3;
 		NullCheck(L_7);
 		Type_t* L_8;
-		L_8 = VirtualFuncInvoker0< Type_t* >::Invoke(17, L_7);
+		L_8 = VirtualFuncInvoker0< Type_t* >::Invoke(19, L_7);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_9 = { reinterpret_cast<intptr_t> (ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_10;
@@ -11828,7 +11828,7 @@ IL_0013:
 		FieldInfo_t* L_14 = V_3;
 		NullCheck(L_14);
 		RuntimeObject* L_15;
-		L_15 = VirtualFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(24, L_14, NULL);
+		L_15 = VirtualFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(27, L_14, NULL);
 		V_4 = ((ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE*)IsInstClass((RuntimeObject*)L_15, ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE_il2cpp_TypeInfo_var));
 		ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE* L_16 = V_4;
 		if (!L_16)
@@ -21859,7 +21859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BitField_set_enumType_mB03F8F62663EF345A
 		Type_t* L_0 = ___0_value;
 		NullCheck(L_0);
 		bool L_1;
-		L_1 = VirtualFuncInvoker0< bool >::Invoke(69, L_0);
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(72, L_0);
 		if (!L_1)
 		{
 			goto IL_001c;
@@ -21873,7 +21873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BitField_set_enumType_mB03F8F62663EF345A
 		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
 		NullCheck(L_2);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5;
-		L_5 = VirtualFuncInvoker2< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, Type_t*, bool >::Invoke(13, L_2, L_4, (bool)0);
+		L_5 = VirtualFuncInvoker2< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, Type_t*, bool >::Invoke(14, L_2, L_4, (bool)0);
 		NullCheck(L_5);
 		if ((((RuntimeArray*)L_5)->max_length))
 		{
@@ -26608,7 +26608,7 @@ IL_000f:
 		L_5 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_4, NULL);
 		NullCheck(L_3);
 		bool L_6;
-		L_6 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(21, L_3, L_5);
+		L_6 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(23, L_3, L_5);
 		if (L_6)
 		{
 			goto IL_002c;
@@ -26709,7 +26709,7 @@ IL_0014:
 		Type_t* L_4 = ___0_type;
 		NullCheck(L_4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5;
-		L_5 = VirtualFuncInvoker1< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, bool >::Invoke(12, L_4, (bool)0);
+		L_5 = VirtualFuncInvoker1< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, bool >::Invoke(13, L_4, (bool)0);
 		V_2 = L_5;
 		V_3 = 0;
 		goto IL_005e;
@@ -26816,7 +26816,7 @@ IL_007a:
 		Type_t* L_27 = ___0_type;
 		NullCheck(L_27);
 		String_t* L_28;
-		L_28 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_27);
+		L_28 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_27);
 		V_0 = L_28;
 	}
 
@@ -27052,7 +27052,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VolumeComponent_t8121D1F6054A9DFB3A596EE451FD
 		Type_t* L_2 = ___0_volumeComponentType;
 		NullCheck(L_1);
 		bool L_3;
-		L_3 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_1, L_2);
+		L_3 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(24, L_1, L_2);
 		if (L_3)
 		{
 			goto IL_0014;
