@@ -2424,6 +2424,7 @@ struct IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023  : public RuntimeOb
 	UIRoot_t072B39107FA6C872C2ADA9B7F32FD7E028824056* ___ui;
 	ShopView_t2866204B566E69596F5035C0EE490362A36D5E27* ___shop;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___root;
+	bool ___showPolicy;
 };
 struct IapStoreInfo_tA8453CB2860A764B8843A1DC91B85F22C04825C8  : public RuntimeObject
 {
@@ -4363,16 +4364,17 @@ struct U3CU3Ec__DisplayClass5_0_t0A788155D6F98CBDC6CDEA34FB4227977F212BAB  : pub
 struct U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556  : public RuntimeObject
 {
 };
-struct U3CU3Ec__DisplayClass10_0_t315C5F1C8535324D591AF6633B089A2C125E738C  : public RuntimeObject
+struct U3CU3Ec__DisplayClass11_0_tE17B00D2E72D62BD77571D5C4907957D475AA64A  : public RuntimeObject
 {
 	IapConfig_tA94984232F2EF705D557F8C4E78B3D5D1A57483A* ___cfg;
+	IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023* ___U3CU3E4__this;
 };
-struct U3CU3Ec__DisplayClass11_0_tE17B00D2E72D62BD77571D5C4907957D475AA64A  : public RuntimeObject
+struct U3CU3Ec__DisplayClass12_0_t3328C528B8C1E18C7E5455BD86642494D725E217  : public RuntimeObject
 {
 	IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023* ___U3CU3E4__this;
 	IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* ___p;
 };
-struct U3CU3Ec__DisplayClass12_0_t3328C528B8C1E18C7E5455BD86642494D725E217  : public RuntimeObject
+struct U3CU3Ec__DisplayClass13_0_tA2A99B8D59D652242712FA14BDA7576F7EC3528D  : public RuntimeObject
 {
 	IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023* ___U3CU3E4__this;
 	IapProduct_t2FD77391AED28CD76E34B546D6E3B32DB69C199B* ___p;
@@ -26329,7 +26331,7 @@ struct U3CU3Ec_t79AD56B061A1D9C437D08D806F5E6C567C8848EF_StaticFields
 struct U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556_StaticFields
 {
 	U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556* ___U3CU3E9;
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___U3CU3E9__10_0;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___U3CU3E9__11_0;
 };
 struct U3CU3Ec_tA0154554BCDA3CC95AD93EB747FCAE5E39616389_StaticFields
 {
@@ -29698,19 +29700,19 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10145[38] =
 	static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333_StaticFields, ___TrayTypes)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___ui)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___flow)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___hud)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___feverBar)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___feverFill)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___tray)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___livesRow)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___perksRow)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___banner)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___pause)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___clock)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___score)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___feverNum)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___balls)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___bannerBig)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___bannerSmall)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___hint)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___gauge)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___ring)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___gemLabels)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___gemCells)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___lifeIcons)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___perkLevels)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___bannerHide)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ____ticket)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CSecondsU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CScoreU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CComboU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CFever01U3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CFeverU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CBallsU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CNextBall01U3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CLivesU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CLivesMaxU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___Caught)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CGoalU3Ek__BackingField)),static_cast<int32_t>(offsetof(HudView_tBD5926DC5D9D4331F119E67C8E5BD856DF9A1333, ___U3CGoalTargetU3Ek__BackingField)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10146[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556_StaticFields, ___U3CU3E9)),static_cast<int32_t>(offsetof(U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556_StaticFields, ___U3CU3E9__10_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10147[1] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556_StaticFields, ___U3CU3E9)),static_cast<int32_t>(offsetof(U3CU3Ec_t052E5403678B1E92A98A74F53DCC2254E42E8556_StaticFields, ___U3CU3E9__11_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10147[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t315C5F1C8535324D591AF6633B089A2C125E738C, ___cfg)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_tE17B00D2E72D62BD77571D5C4907957D475AA64A, ___cfg)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_tE17B00D2E72D62BD77571D5C4907957D475AA64A, ___U3CU3E4__this)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10148[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_tE17B00D2E72D62BD77571D5C4907957D475AA64A, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_tE17B00D2E72D62BD77571D5C4907957D475AA64A, ___p)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t3328C528B8C1E18C7E5455BD86642494D725E217, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t3328C528B8C1E18C7E5455BD86642494D725E217, ___p)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10149[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t3328C528B8C1E18C7E5455BD86642494D725E217, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t3328C528B8C1E18C7E5455BD86642494D725E217, ___p)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10150[4] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tA2A99B8D59D652242712FA14BDA7576F7EC3528D, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tA2A99B8D59D652242712FA14BDA7576F7EC3528D, ___p)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10150[5] = 
 {
-	0,static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___ui)),static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___shop)),static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___root)),};
+	0,static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___ui)),static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___shop)),static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___root)),static_cast<int32_t>(offsetof(IapShopView_tB8D23858363BCDDA67684C18082ECB0E0B19E023, ___showPolicy)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10151[1] = 
 {
 	static_cast<int32_t>(offsetof(StarGlyph_tD949ED3C158D39A4F37B545B5937CA55DEE8EB75, ___on)),};
